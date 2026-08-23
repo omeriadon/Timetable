@@ -25,7 +25,6 @@ nonisolated enum NotificationLeadTime: Int, Codable, CaseIterable, Defaults.Seri
 nonisolated struct AccountSettings: Codable, Defaults.Serializable, Hashable {
 	var liveActivitiesEnabled: Bool
 	var appFontDesign: AppFontDesign
-	var appBackground: AppBackground
 	var futureEventRange: FutureEventRange
 	var watchBleedEnabled: Bool
 	var notificationsEnabled: Bool
@@ -43,7 +42,6 @@ nonisolated struct AccountSettings: Codable, Defaults.Serializable, Hashable {
 	static let `default` = AccountSettings(
 		liveActivitiesEnabled: true,
 		appFontDesign: .monospaced,
-		appBackground: .solid,
 		futureEventRange: .oneMonth,
 		watchBleedEnabled: true,
 		notificationsEnabled: true,
@@ -58,7 +56,6 @@ nonisolated struct AccountSettings: Codable, Defaults.Serializable, Hashable {
 	init(
 		liveActivitiesEnabled: Bool,
 		appFontDesign: AppFontDesign = .monospaced,
-		appBackground: AppBackground = .solid,
 		futureEventRange: FutureEventRange = .oneMonth,
 		watchBleedEnabled: Bool = true,
 		notificationsEnabled: Bool,
@@ -71,7 +68,6 @@ nonisolated struct AccountSettings: Codable, Defaults.Serializable, Hashable {
 	) {
 		self.liveActivitiesEnabled = liveActivitiesEnabled
 		self.appFontDesign = appFontDesign
-		self.appBackground = appBackground
 		self.futureEventRange = futureEventRange
 		self.watchBleedEnabled = watchBleedEnabled
 		self.notificationsEnabled = notificationsEnabled
@@ -88,7 +84,6 @@ nonisolated struct AccountSettings: Codable, Defaults.Serializable, Hashable {
 		let legacyContainer = try decoder.container(keyedBy: LegacyCodingKeys.self)
 		liveActivitiesEnabled = try container.decodeIfPresent(Bool.self, forKey: .liveActivitiesEnabled) ?? Self.default.liveActivitiesEnabled
 		appFontDesign = try container.decodeIfPresent(AppFontDesign.self, forKey: .appFontDesign) ?? Self.default.appFontDesign
-		appBackground = try container.decodeIfPresent(AppBackground.self, forKey: .appBackground) ?? Self.default.appBackground
 		futureEventRange = try container.decodeIfPresent(FutureEventRange.self, forKey: .futureEventRange) ?? Self.default.futureEventRange
 		watchBleedEnabled = try container.decodeIfPresent(Bool.self, forKey: .watchBleedEnabled) ?? Self.default.watchBleedEnabled
 		notificationsEnabled = try container.decodeIfPresent(Bool.self, forKey: .notificationsEnabled) ?? Self.default.notificationsEnabled

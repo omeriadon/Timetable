@@ -21,18 +21,6 @@ struct AppearanceSettingsView: View {
 				}
 			}
 			.glurListRowBackground()
-
-			Section("Background") {
-				ForEach(AppBackground.allCases) { background in
-					AppBackgroundSelectionRow(
-						background: background,
-						isSelected: settings.appBackground == background,
-						select: { select(background) }
-					)
-					.listRowInsets(EdgeInsets(top: 6, leading: 0, bottom: 6, trailing: 0))
-					.listRowBackground(Color.clear)
-				}
-			}
 		}
 		.appPaperBackground()
 		.appNavigationTitle("Appearance", accent: true)
@@ -46,15 +34,6 @@ struct AppearanceSettingsView: View {
 				save(settings)
 			}
 		)
-	}
-
-	private func select(_ background: AppBackground) {
-		guard settings.appBackground != background else {
-			return
-		}
-
-		settings.appBackground = background
-		save(settings)
 	}
 
 	private func save(_ proposedSettings: AccountSettings) {

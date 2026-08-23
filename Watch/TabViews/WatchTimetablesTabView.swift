@@ -153,7 +153,7 @@ struct WatchTimetablesTabView: View {
 		TabView {
 			WatchPage(
 				verticalInset: verticalCardInset,
-				usesBackground: false
+				usesBackground: true
 			) {
 				ContentView()
 			}
@@ -182,10 +182,7 @@ struct WatchTimetablesTabView: View {
 		}
 		.tabViewStyle(.verticalPage)
 		.dynamicTypeSize(.xSmall)
-		.background {
-			WatchPaperBackground(imageName: "paperGray", cornerRadius: 0)
-				.ignoresSafeArea()
-		}
+		.background(Color.black)
 		.ignoresSafeArea()
 	}
 }

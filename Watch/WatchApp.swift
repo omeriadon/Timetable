@@ -18,9 +18,7 @@ struct TimetableWatchApp: App {
 	var body: some Scene {
 		WindowGroup {
 			ZStack {
-				WatchAppBackground(background: accountSettings.appBackground)
-					.id(accountSettings.appBackground)
-					.transition(.opacity)
+				Color.black
 
 				ZStack(alignment: .top) {
 					WatchSessionRootView(sessionStore: sessionStore)
@@ -29,7 +27,6 @@ struct TimetableWatchApp: App {
 				.fontDesign(accountSettings.appFontDesign.swiftUIFontDesign)
 				.fontWidth(accountSettings.appFontDesign.swiftUIFontWidth)
 			}
-			.animation(.easeInOut(duration: 0.25), value: accountSettings.appBackground)
 			.environment(\.statusBadgeManager, statusBadgeManager)
 			.buttonStyle(.haptic)
 			.task {
