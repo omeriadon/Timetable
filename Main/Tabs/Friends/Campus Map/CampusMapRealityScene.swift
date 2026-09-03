@@ -10,6 +10,8 @@ enum CampusMapRealityScene {
 		)
 		ground.position = [0, -0.3, 0]
 		root.addChild(ground)
+		root.addChild(oval())
+		root.addChild(tennisCourts())
 
 		for path in paths {
 			let entity = ModelEntity(
@@ -34,15 +36,65 @@ enum CampusMapRealityScene {
 			entity.position = [Float(building.position.x), 0.2, Float(building.position.z)]
 			root.addChild(entity)
 		}
+		for structure in auxiliaryStructures {
+			root.addChild(box(
+				size: structure.size,
+				position: structure.position,
+				height: structure.height,
+				angle: structure.angle
+			))
+		}
 
 		return root
 	}
 
 	private static let paths: [(x: CGFloat, z: CGFloat, width: CGFloat, depth: CGFloat)] = [
-		(0, 0.8, 12, 0.42),
-		(-1.0, 1.8, 0.42, 4.5),
-		(2.6, 1.5, 0.42, 4.0),
+		(0, 0.4, 13, 0.38),
+		(-1.7, -1.2, 0.38, 8.0),
+		(3.1, 0.8, 0.38, 8.6),
+		(-4.0, 0.0, 6.0, 0.34),
 	]
+
+	private static let auxiliaryStructures: [(size: SIMD2<Float>, position: SIMD2<Float>, height: Float, angle: Float)] = [
+		([3.8, 0.8], [-3.4, -0.7], 1.15, 0.2),
+		([2.4, 0.7], [-3.8, -2.0], 0.75, -0.35),
+		([2.8, 0.8], [4.2, -1.7], 1.0, -0.15),
+		([2.0, 0.6], [4.9, -0.4], 0.7, 0.3),
+	]
+
+	private static func oval() -> ModelEntity {
+		let entity = ModelEntity(
+			mesh: .generateCylinder(radius: 2.7, height: 0.08),
+			materials: [material(.systemGreen.withAlphaComponent(0.9))]
+		)
+		entity.position = [0, -0.2, 0]
+		entity.scale = [1.35, 1, 0.72]
+		return entity
+	}
+
+	private static func tennisCourts() -> ModelEntity {
+		let entity = ModelEntity(
+			mesh: .generateBox(size: [3.0, 0.05, 1.8]),
+			materials: [material(.systemTeal.withAlphaComponent(0.75))]
+		)
+		entity.position = [5.0, -0.2, -3.2]
+		return entity
+	}
+
+	private static func box(
+		size: SIMD2<Float>,
+		position: SIMD2<Float>,
+		height: Float,
+		angle: Float
+	) -> ModelEntity {
+		let entity = ModelEntity(
+			mesh: .generateBox(size: [size.x, height, size.y]),
+			materials: [material(.systemBlue.withAlphaComponent(0.7))]
+		)
+		entity.position = [position.x, height / 2 - 0.25, position.y]
+		entity.orientation = simd_quatf(angle: angle, axis: [0, 1, 0])
+		return entity
+	}
 
 	private static func material(_ color: UIColor) -> SimpleMaterial {
 		SimpleMaterial(color: color, roughness: 0.8, isMetallic: false)

@@ -4,35 +4,37 @@ enum CampusMapModel {
 	static let buildings: [CampusMapBuilding] = [
 		CampusMapBuilding(
 			building: .mills,
-			position: .init(x: -4.4, z: -1.2),
-			size: .init(width: 4.0, height: 4.2)
+			position: .init(x: -5.4, z: -2.3),
+			size: .init(width: 2.6, height: 1.6)
 		),
 		CampusMapBuilding(
 			building: .andrews,
-			position: .init(x: 0.2, z: -1.7),
-			size: .init(width: 3.8, height: 3.4)
+			position: .init(x: 1.6, z: 3.1),
+			size: .init(width: 2.6, height: 1.5)
 		),
 		CampusMapBuilding(
 			building: .beasley,
-			position: .init(x: 4.2, z: -1.0),
-			size: .init(width: 3.3, height: 4.5)
+			position: .init(x: -1.5, z: 3.3),
+			size: .init(width: 2.8, height: 1.4)
 		),
 		CampusMapBuilding(
 			building: .gardham,
-			position: .init(x: -3.3, z: 3.6),
-			size: .init(width: 3.0, height: 2.4)
+			position: .init(x: -5.3, z: -4.2),
+			size: .init(width: 2.4, height: 1.3)
 		),
 		CampusMapBuilding(
 			building: .embletonMusicCentre,
-			position: .init(x: 0.9, z: 3.8),
-			size: .init(width: 3.4, height: 2.2)
+			position: .init(x: -4.0, z: 4.0),
+			size: .init(width: 2.5, height: 1.4)
 		),
 		CampusMapBuilding(
 			building: .stokes,
-			position: .init(x: 4.3, z: 3.8),
-			size: .init(width: 2.6, height: 2.2)
+			position: .init(x: 5.2, z: 4.3),
+			size: .init(width: 2.0, height: 1.2)
 		),
 	]
+
+	static let campusBounds = CGRect(x: -8, y: -6, width: 16, height: 12)
 
 	static func mappedFriends(
 		from friends: [FriendSummary],
