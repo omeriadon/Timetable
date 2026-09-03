@@ -2,7 +2,7 @@ import RealityKit
 import UIKit
 
 enum CampusMapRealityScene {
-	static func makeRoot() -> Entity {
+	static func makeRoot(mappedFriends: [CampusMapFriend] = []) -> Entity {
 		let root = Entity()
 		let ground = ModelEntity(
 			mesh: .generateBox(size: [14, 0.12, 10]),
@@ -43,6 +43,9 @@ enum CampusMapRealityScene {
 				height: structure.height,
 				angle: structure.angle
 			))
+		}
+		for friend in mappedFriends {
+			root.addChild(friendPin(at: friend.mapPosition))
 		}
 
 		return root
@@ -94,6 +97,24 @@ enum CampusMapRealityScene {
 		entity.position = [position.x, height / 2 - 0.25, position.y]
 		entity.orientation = simd_quatf(angle: angle, axis: [0, 1, 0])
 		return entity
+	}
+
+	private static func friendPin(at position: CampusMapPosition) -> Entity {
+		let pin = Entity()
+		let stem = ModelEntity(
+			mesh: .generateCylinder(height: 0.46, radius: 0.08),
+			materials: [material(.systemOrange)]
+		)
+		stem.position = [0, 0.23, 0]
+		pin.addChild(stem)
+		let head = ModelEntity(
+			mesh: .generateSphere(radius: 0.18),
+			materials: [material(.systemOrange)]
+		)
+		head.position = [0, 0.53, 0]
+		pin.addChild(head)
+		pin.position = [Float(position.x), Float(position.y), Float(position.z)]
+		return pin
 	}
 
 	private static func material(_ color: UIColor) -> SimpleMaterial {

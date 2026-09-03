@@ -21,7 +21,13 @@ struct FriendsView: View {
 	@Environment(AppRouter.self) private var router
 
 	var body: some View {
-		searchableContent
+		Group {
+			if friendsDisplayMode == .map {
+				campusMapContent
+			} else {
+				searchableContent
+			}
+		}
 			.appPaperBackground()
 			.animation(.easeInOut, value: filteredFriends.map(\.id))
 			.scrollEdgeEffect()
@@ -113,6 +119,38 @@ struct FriendsView: View {
 			}
 	}
 
+	private var campusMapContent: some View {
+		VStack(spacing: 12) {
+			LocationStatusRow(showsArrivalStatistics: $showsArrivalStatistics)
+				.padding(.horizontal)
+				.popover(isPresented: $showsArrivalStatistics) {
+					PersonalArrivalStatisticsView()
+						.presentationCompactAdaptation(.popover)
+				}
+
+			Picker("Friends display", selection: $friendsDisplayMode) {
+				ForEach(FriendsDisplayMode.allCases) { mode in
+					Label(mode.title, systemImage: mode.symbol)
+						.tag(mode)
+				}
+			}
+			.pickerStyle(.segmented)
+			.padding(.horizontal)
+			.accessibilityLabel("Friends display")
+
+			CampusMapView(friends: filteredFriends) { friend in
+				if presentation == .iOS {
+					selectedFriend = friend
+				} else {
+					router.navigate(to: .friends(.friend(id: friend.id)))
+				}
+			}
+			.frame(maxWidth: .infinity, maxHeight: .infinity)
+			.padding(.horizontal)
+			.padding(.bottom)
+		}
+	}
+
 	let isPad = UIDevice.current.userInterfaceIdiom == .pad
 
 	private func animatedScrollCard(_ content: some View) -> some View {
@@ -140,15 +178,7 @@ struct FriendsView: View {
 				.pickerStyle(.segmented)
 				.accessibilityLabel("Friends display")
 
-				if friendsDisplayMode == .map {
-					CampusMapView(friends: filteredFriends) { friend in
-						if presentation == .iOS {
-							selectedFriend = friend
-						} else {
-							router.navigate(to: .friends(.friend(id: friend.id)))
-						}
-					}
-				} else if friends.isEmpty {
+				if friends.isEmpty {
 					ContentUnavailableView(
 						"No Friends Yet",
 						systemImage: "person.2.slash",
@@ -160,7 +190,7 @@ struct FriendsView: View {
 					ContentUnavailableView.search(text: cleanedSearchText)
 						.padding(.top, 72)
 						.transition(.blurReplace)
-				} else if friendsDisplayMode == .list {
+				} else {
 					let forEach = ForEach(filteredFriends) { friend in
 						Button {
 							if presentation == .iOS {

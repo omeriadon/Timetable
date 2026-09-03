@@ -8,14 +8,19 @@ struct CampusMapMarkerView: View {
 		Button {
 			selectFriend(friend.friend)
 		} label: {
-			VStack(spacing: 2) {
+			HStack(spacing: 6) {
 				Image(systemName: "person.crop.circle.fill")
-					.font(.title2)
+					.font(.title3)
 					.symbolRenderingMode(.palette)
 					.foregroundStyle(.white, .brown)
-				Text(friend.displayName)
-					.font(.caption2.weight(.semibold))
-					.lineLimit(1)
+				VStack(alignment: .leading, spacing: 1) {
+					Text(friend.displayName)
+						.font(.caption.weight(.semibold))
+						.lineLimit(1)
+					Text(friend.classroom.displayName)
+						.font(.caption2)
+						.foregroundStyle(.secondary)
+				}
 			}
 			.padding(4)
 			.background(.thinMaterial, in: Capsule())
