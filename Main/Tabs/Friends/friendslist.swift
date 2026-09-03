@@ -13,6 +13,7 @@ struct FriendsView: View {
 	@FocusState private var isSearchFieldFocused
 	@State private var showsArrivalStatistics = false
 	@State private var showsLocationStatusSheet = false
+	@State private var friendsDisplayMode = FriendsDisplayMode.list
 	@Namespace private var friendSheetNamespace
 	@AccessibilityFocusState private var focusedFriendID: UUID?
 	@Environment(\.accessibilityReduceMotion) private var reduceMotion
@@ -130,7 +131,24 @@ struct FriendsView: View {
 	private var friendsList: some View {
 		ScrollView {
 			let vStack = VStack(spacing: 14) {
-				if friends.isEmpty {
+				Picker("Friends display", selection: $friendsDisplayMode) {
+					ForEach(FriendsDisplayMode.allCases) { mode in
+						Label(mode.title, systemImage: mode.symbol)
+							.tag(mode)
+					}
+				}
+				.pickerStyle(.segmented)
+				.accessibilityLabel("Friends display")
+
+				if friendsDisplayMode == .map {
+					CampusMapView(friends: filteredFriends) { friend in
+						if presentation == .iOS {
+							selectedFriend = friend
+						} else {
+							router.navigate(to: .friends(.friend(id: friend.id)))
+						}
+					}
+				} else if friends.isEmpty {
 					ContentUnavailableView(
 						"No Friends Yet",
 						systemImage: "person.2.slash",
@@ -142,7 +160,7 @@ struct FriendsView: View {
 					ContentUnavailableView.search(text: cleanedSearchText)
 						.padding(.top, 72)
 						.transition(.blurReplace)
-				} else {
+				} else if friendsDisplayMode == .list {
 					let forEach = ForEach(filteredFriends) { friend in
 						Button {
 							if presentation == .iOS {
