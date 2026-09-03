@@ -64,7 +64,7 @@ enum CampusMapRealityScene {
 
 	private static func oval() -> ModelEntity {
 		let entity = ModelEntity(
-			mesh: .generateCylinder(radius: 2.7, height: 0.08),
+			mesh: .generateCylinder(height: 0.08, radius: 2.7),
 			materials: [material(.systemGreen.withAlphaComponent(0.9))]
 		)
 		entity.position = [0, -0.2, 0]

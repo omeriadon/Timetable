@@ -52,41 +52,25 @@ struct CampusMapView: View {
 	}
 
 	private var mapCanvas: some View {
-		ZStack {
-			RealityView { content, attachments in
-				let root = CampusMapRealityScene.makeRoot()
-				sceneRoot = root
-				content.add(root)
-				for mappedFriend in mappedFriends {
-					guard let marker = attachments.entity(for: mappedFriend.id.uuidString) else {
-						continue
-					}
-					marker.position = [
-						Float(mappedFriend.mapPosition.x),
-						Float(mappedFriend.mapPosition.y),
-						Float(mappedFriend.mapPosition.z),
-					]
-					root.addChild(marker)
+		GeometryReader { proxy in
+			ZStack {
+				RealityView { content in
+					let root = CampusMapRealityScene.makeRoot()
+					sceneRoot = root
+					content.add(root)
+				} update: { _ in
+					let horizontalRotation = simd_quatf(
+						angle: Float((orbit.width + dragTranslation.width) * 0.004),
+						axis: [0, 1, 0]
+					)
+					sceneRoot.transform.rotation = horizontalRotation
+					sceneRoot.transform.scale = SIMD3<Float>(repeating: Float(zoom * gestureZoom))
 				}
-			} update: { _, _ in
-				let horizontalRotation = simd_quatf(
-					angle: Float((orbit.width + dragTranslation.width) * 0.004),
-					axis: [0, 1, 0]
-				)
-				let verticalRotation = simd_quatf(
-					angle: Float((orbit.height + dragTranslation.height) * 0.002),
-					axis: [1, 0, 0]
-				)
-				sceneRoot.transform.rotation = horizontalRotation * verticalRotation
-				sceneRoot.transform.scale = SIMD3<Float>(repeating: Float(zoom * gestureZoom))
-			} attachments: {
 				ForEach(mappedFriends) { mappedFriend in
-					Attachment(id: mappedFriend.id.uuidString) {
-						CampusMapMarkerView(friend: mappedFriend, selectFriend: selectFriend)
-					}
+					CampusMapMarkerView(friend: mappedFriend, selectFriend: selectFriend)
+						.position(projectedPoint(for: mappedFriend.mapPosition, in: proxy.size))
 				}
 			}
-			.id(mappedFriends.map(\.id))
 			.simultaneousGesture(dragGesture.simultaneously(with: magnifyGesture))
 			.accessibilityElement(children: .contain)
 			.accessibilityLabel("Interactive 3D campus map")
@@ -96,6 +80,20 @@ struct CampusMapView: View {
 		}
 	}
 
+	private func projectedPoint(for position: CampusMapPosition, in size: CGSize) -> CGPoint {
+		let bounds = CampusMapModel.campusBounds
+		let baseX = (position.x - bounds.minX) / bounds.width * size.width
+		let baseY = (position.z - bounds.minY) / bounds.height * size.height
+		let center = CGPoint(x: size.width / 2, y: size.height / 2)
+		let angle = CGFloat((orbit.width + dragTranslation.width) * 0.004)
+		let relativeX = (baseX - center.x) * cos(angle) - (baseY - center.y) * sin(angle)
+		let relativeY = (baseX - center.x) * sin(angle) + (baseY - center.y) * cos(angle)
+		return CGPoint(
+			x: center.x + relativeX * zoom * gestureZoom,
+			y: center.y + relativeY * zoom * gestureZoom
+		)
+	}
+
 	private var dragGesture: some Gesture {
 		DragGesture(minimumDistance: 4)
 			.updating($dragTranslation) { value, state, _ in
@@ -103,10 +101,6 @@ struct CampusMapView: View {
 			}
 			.onEnded { value in
 				orbit.width += value.translation.width
-				orbit.height = min(
-					max(orbit.height + value.translation.height, -120),
-					120
-				)
 			}
 	}
 
