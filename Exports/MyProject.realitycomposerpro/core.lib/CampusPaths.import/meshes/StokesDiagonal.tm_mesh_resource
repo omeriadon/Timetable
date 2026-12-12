@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "eef27dad-3f90-e648-32bd-9c679d0faa83"
+models: [
+	{
+		__uuid: "d25950a6-06fb-de73-3e6e-353194124611"
+		name: "StokesDiagonal"
+		geometry: "5fd748a5-c128-d415-d15d-2471ebc8e001"
+		bounds_min: {
+			__uuid: "da41dd72-a8ef-da12-94cb-55ea4402ca5f"
+			x: 25.706600189208984
+			z: -5.534599781036377
+		}
+		bounds_max: {
+			__uuid: "1519604e-a9c2-1f03-ff1b-00ced5feffb3"
+			x: 42.669700622558594
+			y: 0.039999999105930328
+			z: 3.4365999698638916
+		}
+	}
+]
+__asset_uuid: "2fcc9659-f284-5e0f-22a1-d0ea0c358eb3"

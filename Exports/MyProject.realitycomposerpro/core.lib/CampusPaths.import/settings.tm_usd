@@ -1,0 +1,66 @@
+__type: "tm_usd_asset"
+__uuid: "44c6a1ac-4f0e-4ed9-6051-480eea0d5d41"
+source_path: "../CampusPaths.usda"
+settings: [
+	{
+		__type: "tm_scene_optimizer"
+		__uuid: "89179c50-5497-75e6-c37c-580be333bb82"
+		settings: {
+			__uuid: "78a76ac9-1532-d5b5-55af-887b3d780f7e"
+			graph: {
+				__uuid: "21ac243b-26b3-5400-8b65-38c1f2339bc2"
+				interface: {
+					__uuid: "310360f3-7d40-27c7-92f9-fe166fc5dbcc"
+					inputs: [
+						{
+							__uuid: "3f8cde56-d993-db21-9104-ea36b3154381"
+							name: "Merging Mode"
+							id: "scene_optimizer_settings__merging_mode"
+							value: {
+								__type: "tm_scene_optimizer_merging_mode"
+								__uuid: "65fa3349-5026-e2de-2fc9-c1533f00b615"
+							}
+							public: true
+						}
+						{
+							__uuid: "576eb3cd-d803-28dd-d560-7726a3fb7e39"
+							name: "Entities to Keep"
+							id: "scene_optimizer_settings__keep_entities_list"
+							value: {
+								__type: "tm_scene_optimizer_keep_entities_list"
+								__uuid: "16b0fea5-2c07-c93f-7a21-dd52935103c8"
+							}
+							public: true
+						}
+					]
+				}
+			}
+		}
+		output: "1d44af22-1e72-3ff3-0f09-d293af394d54"
+	}
+	{
+		__type: "tm_lod_generator"
+		__uuid: "b592a44f-a396-a7e1-4cfc-f38d6366b66f"
+	}
+]
+pro_settings: [
+	{
+		__type: "tm_usd_purpose_settings"
+		__uuid: "22a7d153-ff84-4040-6907-47f19cd725a4"
+	}
+	{
+		__type: "tm_usd_dev_settings"
+		__uuid: "69e968a7-fa20-a43d-b2d7-2ccec923fa7c"
+		mesh_creation_graph: "feefd623-b26a-6155-97b0-2dd807e0e1c3"
+	}
+]
+variants: [
+	{
+		__uuid: "959d3514-023e-2c89-8c05-7e37ddc569a7"
+		name: "Default"
+		root_entity: "a9d0b8d9-37a5-8219-d256-a5199edc49d2"
+		proxy_entity: "76de9288-a485-2d99-1745-28fb1fb3522b"
+		session: "41380cd3-6830-8c7f-bda0-1e4e31829e16"
+	}
+]
+__asset_uuid: "19b74ff0-5330-3d2e-dffe-5c6b95b25fb0"

@@ -1,0 +1,66 @@
+__type: "tm_usd_asset"
+__uuid: "231a9304-2b98-9f01-99c6-529844a2fd6b"
+source_path: "/Users/omeriadon/Documents/Xcode_App_Library/Timetable/Exports/CampusBoundary.usda"
+settings: [
+	{
+		__type: "tm_scene_optimizer"
+		__uuid: "aedb94ab-c078-79e9-4819-f7626732d31e"
+		settings: {
+			__uuid: "f4cf90a2-36da-a7e8-7561-bef9ee19eb9d"
+			graph: {
+				__uuid: "4eff4753-7cbb-3e65-132e-a0c0cacede37"
+				interface: {
+					__uuid: "409914e0-25e6-533f-e3ce-8c1cdb5fbdd4"
+					inputs: [
+						{
+							__uuid: "f2a44670-5256-08db-c398-30a7d2ad3f0d"
+							name: "Merging Mode"
+							id: "scene_optimizer_settings__merging_mode"
+							value: {
+								__type: "tm_scene_optimizer_merging_mode"
+								__uuid: "21767e64-7227-0d3b-6e09-897446c7900e"
+							}
+							public: true
+						}
+						{
+							__uuid: "f416ce0b-e90e-aa89-375b-8f27e3058ad7"
+							name: "Entities to Keep"
+							id: "scene_optimizer_settings__keep_entities_list"
+							value: {
+								__type: "tm_scene_optimizer_keep_entities_list"
+								__uuid: "03e54b64-b9b7-11f2-85e4-e907371142ab"
+							}
+							public: true
+						}
+					]
+				}
+			}
+		}
+		output: "aee3f035-5ea4-0051-1a29-2a9579282c12"
+	}
+	{
+		__type: "tm_lod_generator"
+		__uuid: "df9f62d4-834b-e958-b5db-cb639c0f1482"
+	}
+]
+pro_settings: [
+	{
+		__type: "tm_usd_purpose_settings"
+		__uuid: "c2fbf8c3-c22e-6028-5e8b-83034129d28e"
+	}
+	{
+		__type: "tm_usd_dev_settings"
+		__uuid: "26af34dd-ebac-2d75-dabc-78aac5cb59b3"
+		mesh_creation_graph: "feefd623-b26a-6155-97b0-2dd807e0e1c3"
+	}
+]
+variants: [
+	{
+		__uuid: "5f8ca1cb-81b7-442c-fe86-ebc93b5cf23e"
+		name: "Default"
+		root_entity: "e54f3810-62af-5160-7546-d0e5d3996b7f"
+		proxy_entity: "c3e53e47-deb6-94ac-f488-0095753ad873"
+		session: "40f059e2-c1f7-be3b-08b2-acba3fb04fad"
+	}
+]
+__asset_uuid: "f705d5cc-a9c8-1082-2323-ba94b6a3d754"

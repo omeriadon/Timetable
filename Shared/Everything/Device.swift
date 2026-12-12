@@ -12,33 +12,33 @@
 enum Device {
 	static var isIOS: Bool {
 		#if os(iOS)
-			return true
+			true
 		#else
-			return false
+			false
 		#endif
 	}
 
 	static var isMacOS: Bool {
 		#if os(macOS)
-			return true
+			true
 		#else
-			return false
+			false
 		#endif
 	}
 
 	static var isWatchOS: Bool {
 		#if os(watchOS)
-			return true
+			true
 		#else
-			return false
+			false
 		#endif
 	}
 
 	static var isTVOS: Bool {
 		#if os(tvOS)
-			return true
+			true
 		#else
-			return false
+			false
 		#endif
 	}
 
@@ -48,17 +48,17 @@ enum Device {
 
 	static var isIPad: Bool {
 		#if os(iOS)
-			return UIDevice.current.userInterfaceIdiom == .pad
+			UIDevice.current.userInterfaceIdiom == .pad
 		#else
-			return false
+			false
 		#endif
 	}
 
 	static var isIPhone: Bool {
 		#if os(iOS)
-			return UIDevice.current.userInterfaceIdiom == .phone
+			UIDevice.current.userInterfaceIdiom == .phone
 		#else
-			return false
+			false
 		#endif
 	}
 }

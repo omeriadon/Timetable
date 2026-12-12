@@ -270,7 +270,7 @@ private struct AdministrationAboutContributorEditor: View {
 				}
 			}
 			.safeAreaBar(edge: .bottom) {
-				if let contributor = target.contributor {
+				if target.contributor != nil {
 					Button("Delete Contributor", systemImage: "trash", role: .destructive) {
 						showsDeleteConfirmation = true
 					}

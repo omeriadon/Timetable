@@ -1,0 +1,73 @@
+__type: "tm_entity"
+__uuid: "3e94ebce-3b91-da19-99a9-509f0d378916"
+__prototype_type: "tm_entity"
+__prototype_uuid: "d29e7e3c-a1c7-0782-ce30-b4defa9600a3"
+name: ""
+components__instantiated: [
+	{
+		__type: "tm_transform_component"
+		__uuid: "573c54c2-a44e-e661-0c7d-0a17955600ee"
+		__prototype_type: "tm_transform_component"
+		__prototype_uuid: "ffdc0c14-e364-c952-764f-2a3d549027ff"
+		local_position_double: {
+			__uuid: "3d3fcecb-fe57-d592-2379-7837acad755f"
+			__prototype_type: "tm_position_double"
+			__prototype_uuid: "a6a71b53-eab0-0fed-383b-cf8e48b6d54f"
+			x: 0
+			y: 0
+			z: 0
+		}
+		local_rotation: {
+			__uuid: "319bb0b1-7b32-bd5b-2dc1-63275c8d4973"
+			__prototype_type: "tm_rotation"
+			__prototype_uuid: "240f1813-2fc5-dc9f-0f54-339432792ff6"
+		}
+		local_scale: {
+			__uuid: "80743b04-1395-3207-d914-de1490264a27"
+			__prototype_type: "tm_scale"
+			__prototype_uuid: "0b26bbc7-861e-699c-1be5-0e1346035427"
+		}
+	}
+	{
+		__type: "tm_render_component"
+		__uuid: "5a5edb22-a295-9fd3-665e-3b9bdb3422c3"
+		__prototype_type: "tm_render_component"
+		__prototype_uuid: "e70e36c5-e524-cf5d-0605-4f6575defa6e"
+		creation_graph: {
+			__uuid: "8c20f39b-f66b-fa6a-8832-d11b7b55b151"
+			__prototype_type: "tm_creation_graph"
+			__prototype_uuid: "0f819324-3858-5dfd-75e3-9d555e921130"
+			graph: {
+				__uuid: "7c5b6ba0-6ae1-6706-7b06-1ce5db485da1"
+				__prototype_type: "tm_graph"
+				__prototype_uuid: "c5f56b96-50c7-3fc5-46f1-5681bde1792b"
+				interface: {
+					__uuid: "2647a1c7-cf5d-4224-da67-9a5dc8d99f70"
+					__prototype_type: "tm_graph_interface"
+					__prototype_uuid: "7e6ea119-7cd7-91b3-9d4d-a9d68a6b8bd6"
+					inputs__instantiated: [
+						{
+							__uuid: "2f5993ff-0f7e-c9cc-6941-47946461182f"
+							__prototype_type: "tm_graph_input"
+							__prototype_uuid: "ea14b25c-fb23-9a27-e8a2-14a23ecb1906"
+							value_set_by_user: true
+							value: {
+								__type: "tm_creation_graph_resource_reference"
+								__uuid: "f811cf9a-c1ef-2aaa-2209-85931035ed32"
+								__prototype_type: "tm_creation_graph_resource_reference"
+								__prototype_uuid: "4725f871-9679-be54-85a5-ec62595ee685"
+								creation_graph: "ab3f0e95-63b1-d2fe-dc81-4fafc856ef85"
+								creation_graph__type: "tm_texture"
+							}
+						}
+					]
+				}
+			}
+		}
+	}
+]
+active: true
+__asset_uuid: "351e841e-df15-f311-c948-afbb21ec9986"
+__asset_labels: [
+	"2cbc16a459dc040f"
+]

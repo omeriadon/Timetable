@@ -309,8 +309,7 @@ nonisolated enum SchoolStateEngine {
 		}
 
 		for (index, period) in periods.enumerated() {
-			guard TimetableLayout.canUse(period: period.number, on: dayIndex) else { continue }
-			guard let periodInterval = interval(for: period, on: date, calendar: calendar) else { continue }
+			guard TimetableLayout.canUse(period: period.number, on: dayIndex), let periodInterval = interval(for: period, on: date, calendar: calendar) else { continue }
 
 			if periodInterval.start <= date, date < periodInterval.end {
 				let next = destination(afterPeriodAt: index, dayIndex: dayIndex, lookup: lookup)
@@ -482,8 +481,7 @@ nonisolated enum SchoolStateEngine {
 		dayIndex: Int,
 		lookup: [Slot: Subject]
 	) -> SchoolStateDestination {
-		guard periods.indices.contains(index) else { return .endOfDay }
-		guard TimetableLayout.canUse(period: periods[index].number, on: dayIndex) else { return .endOfDay }
+		guard periods.indices.contains(index), TimetableLayout.canUse(period: periods[index].number, on: dayIndex) else { return .endOfDay }
 		if let subject = subject(for: periods[index], dayIndex: dayIndex, lookup: lookup) {
 			return .subject(subject)
 		}

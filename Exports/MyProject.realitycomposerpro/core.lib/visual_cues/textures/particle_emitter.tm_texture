@@ -1,0 +1,34 @@
+__type: "tm_texture"
+__uuid: "5fc8da8b-861c-58aa-f5f1-873cea468c73"
+source_filename: "particle_emitter.png"
+source_texture: "6b1c771d-9bce-85b2-939f-12c2c6e1b7d2"
+transform: "cd121f4b2c09f389"
+transform_settings: {
+	__uuid: "997e1d6b-cf53-9e4d-8e8c-0a136a2c0331"
+	__prototype_type: "tm_creation_graph"
+	__prototype_uuid: "8ecdf0e9-16ad-8a58-d16d-8f933a33ecda"
+	graph: {
+		__uuid: "7bf26d65-98a0-fcbb-d6cf-f7f7bdfb9cde"
+		__prototype_type: "tm_graph"
+		__prototype_uuid: "af823c6b-7527-4a14-bd05-6c20cb51ca2d"
+		interface: {
+			__uuid: "ff62193e-5b6e-a556-0241-fa573e2b7b45"
+			__prototype_type: "tm_graph_interface"
+			__prototype_uuid: "9b5202ad-28dd-d1e7-0d42-59c4bd184e27"
+		}
+	}
+}
+color_space: {
+	__uuid: "d179871a-2688-6806-fafe-bcbc0e5d1e05"
+	color_primary: 1
+	transfer_function: 2
+	color_model: 1
+}
+__asset_uuid: "c3695d3f-7979-7ea6-697c-54183038efd7"
+__asset_labels: [
+	"e4bec38d8f73f423"
+	"2cbc16a459dc040f"
+]
+__asset_thumbnail: {
+	__uuid: "e402729d-2b9e-57a5-672f-aed5aca087dd"
+}

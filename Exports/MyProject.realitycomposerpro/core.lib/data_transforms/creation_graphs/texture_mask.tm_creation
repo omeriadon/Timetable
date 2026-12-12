@@ -1,0 +1,240 @@
+__type: "tm_creation_graph"
+__uuid: "9eee8001-52a4-671e-193e-13b33cb6c233"
+graph: {
+	__uuid: "311e84c2-053c-4beb-0569-d8aac8083cd2"
+	nodes: [
+		{
+			__uuid: "d4b449a9-c419-3cf2-fc50-49b8b35f29d5"
+			type: "tm_input_node"
+			position: {
+				__uuid: "4d4d289f-55ac-940a-fb49-5252f2920c05"
+				x: -296.61050415039063
+				y: 82.760269165039063
+			}
+			width: 233.0311279296875
+		}
+		{
+			__uuid: "51211e56-3006-151c-bc6c-e545457b2ced"
+			type: "image_input_archive"
+			position: {
+				__uuid: "21f45e0d-a9a5-c775-dcd4-cafd0eb18e9a"
+				x: -45
+				y: 90
+			}
+		}
+		{
+			__uuid: "3851c593-faba-92ca-0c86-2be91ba721c9"
+			type: "tm_cpu_image_transform_image"
+			position: {
+				__uuid: "d65be1ad-5cb6-5e3b-5c6c-707828d2d2a8"
+				x: 579.6680908203125
+				y: 96.810195922851563
+			}
+			width: 163.833984375
+		}
+		{
+			__uuid: "8786fbc0-e02f-015a-3742-40412c9588ff"
+			type: "tm_cpu_image_transform_image"
+			position: {
+				__uuid: "f812ba2e-911f-88d4-ac0f-76bb4deba6db"
+				x: 266.48675537109375
+				y: 90.375732421875
+			}
+			width: 163.833984375
+		}
+		{
+			__uuid: "8e23bce6-f5d4-2adc-92f5-fe0bb178b091"
+			type: "KTX Image"
+			position: {
+				__uuid: "05bca378-1008-c9d7-74d4-b7099bd25e6f"
+				x: 849.82391357421875
+				y: 101.59811401367188
+			}
+			settings: {
+				__type: "tm_graph_node_dynamic_connectors_settings"
+				__uuid: "28d2e4a8-065f-9b23-46f2-08daaeea9169"
+			}
+		}
+		{
+			__uuid: "0c23b822-9938-d8e3-bc67-1c5c72ecac17"
+			type: "tm_output_node"
+			position: {
+				__uuid: "929c2bef-1707-2400-351a-bf0ede622b24"
+				x: 1063.74365234375
+				y: 119.46382904052734
+			}
+		}
+	]
+	connections: [
+		{
+			__uuid: "b82f8484-d9e5-6946-5b3f-65fd464d28d5"
+			from_node: "d4b449a9-c419-3cf2-fc50-49b8b35f29d5"
+			to_node: "51211e56-3006-151c-bc6c-e545457b2ced"
+			from_connector_hash: "5cfdbdeb8d262422"
+			to_connector_hash: "b10d67d723e27f0a"
+		}
+		{
+			__uuid: "571ca763-6c44-8460-b8ae-9819d45ec73c"
+			from_node: "d4b449a9-c419-3cf2-fc50-49b8b35f29d5"
+			to_node: "8786fbc0-e02f-015a-3742-40412c9588ff"
+			from_connector_hash: "146e3315c3b53200"
+			to_connector_hash: "6bb47b51ae4a21ff"
+		}
+		{
+			__uuid: "6f7af63c-b6b8-4bea-e768-4a3bfb7305aa"
+			from_node: "51211e56-3006-151c-bc6c-e545457b2ced"
+			to_node: "8786fbc0-e02f-015a-3742-40412c9588ff"
+			from_connector_hash: "284126856b22844e"
+			to_connector_hash: "284126856b22844e"
+		}
+		{
+			__uuid: "e9488395-5fc7-c3d6-7bd4-54a9e64cff00"
+			from_node: "d4b449a9-c419-3cf2-fc50-49b8b35f29d5"
+			to_node: "8e23bce6-f5d4-2adc-92f5-fe0bb178b091"
+			from_connector_hash: "4588eaef28f99138"
+			to_connector_hash: "20256542a9020c1f"
+		}
+		{
+			__uuid: "5f25729d-5775-8444-8cb1-229989ac65da"
+			from_node: "d4b449a9-c419-3cf2-fc50-49b8b35f29d5"
+			from_connector_hash: "c3cc4d5bb9d8befa"
+			to_connector_hash: "d4c943cba60c270b"
+		}
+		{
+			__uuid: "e21fb149-6452-af34-adc0-ec6929ce7371"
+			from_node: "d4b449a9-c419-3cf2-fc50-49b8b35f29d5"
+			to_node: "3851c593-faba-92ca-0c86-2be91ba721c9"
+			from_connector_hash: "f69d4c88e433a992"
+			to_connector_hash: "6bb47b51ae4a21ff"
+		}
+		{
+			__uuid: "54bf7e4d-0e5c-da1e-774e-52d41448d408"
+			from_node: "8e23bce6-f5d4-2adc-92f5-fe0bb178b091"
+			to_node: "0c23b822-9938-d8e3-bc67-1c5c72ecac17"
+			from_connector_hash: "284126856b22844e"
+			to_connector_hash: "901b6b8513ed892d"
+		}
+		{
+			__uuid: "ba191c7e-9512-9a6c-4827-9abdb0b5b5dc"
+			from_node: "3851c593-faba-92ca-0c86-2be91ba721c9"
+			to_node: "8e23bce6-f5d4-2adc-92f5-fe0bb178b091"
+			from_connector_hash: "284126856b22844e"
+			to_connector_hash: "590e3973eae48d3c"
+		}
+		{
+			__uuid: "0b7a0814-ab6a-03bd-0148-1af4b34121d6"
+			from_node: "8786fbc0-e02f-015a-3742-40412c9588ff"
+			to_node: "3851c593-faba-92ca-0c86-2be91ba721c9"
+			from_connector_hash: "284126856b22844e"
+			to_connector_hash: "284126856b22844e"
+		}
+	]
+	data: [
+		{
+			__uuid: "7b6ca021-0e80-e5fc-da6b-9685fd08f8cf"
+			to_connector_hash: "26695e621d8cd790"
+			data: {
+				__type: "tm_mipmap_settings"
+				__uuid: "331edb8a-acdf-f356-24f5-46a2a9feb87e"
+				color_space: 0
+			}
+		}
+		{
+			__uuid: "45f17265-eb9c-e19d-ea9b-fdb3f014c57c"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "tm_gpu_image_to_cpu_image_settings"
+				__uuid: "d2de1118-980e-ec39-ba46-3fe0f69220db"
+				release_input: true
+			}
+		}
+		{
+			__uuid: "27a83d62-5bbd-20ab-cdff-3d80832a0df4"
+			to_node: "3851c593-faba-92ca-0c86-2be91ba721c9"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "tm_cpu_image_transform_settings"
+				__uuid: "e5d6e165-7829-fa7b-feb5-39a3248b2966"
+				transform_name: "63889f725c6e4346"
+				settings: {
+					__type: "tm_astc_compressor_settings"
+					__uuid: "63131aaa-75c3-5346-089b-b199e95d9e69"
+				}
+			}
+		}
+	]
+	interface: {
+		__uuid: "80ed42b0-003f-1504-072c-3ea14241dccf"
+		inputs: [
+			{
+				__uuid: "582f0d0c-b429-1ce6-dd5c-aca820c1c7d5"
+				name: "Image Archive"
+				id: "input__graph_15234916005157543415__1"
+				type_hash: "c0e73f6b9d047b45"
+				value: {
+					__type: "tm_image_archive"
+					__uuid: "2211628b-2142-1173-f26c-15ff431c1581"
+					filename: ""
+					validity_hash: 1111
+					description: {
+						__uuid: "7fa3bca1-088f-e5fe-c2b0-4a01ca426662"
+						debug_tag: "Default Image"
+					}
+				}
+				order: 2
+			}
+			{
+				__uuid: "ec880212-ed89-ed08-1001-29d27d3704ce"
+				name: "resize_settings"
+				display_name: "Resize Settings"
+				id: "input__graph_12646737135834450452__11"
+				type_hash: "a160d2705a6d57b1"
+				value_set_by_user: true
+				value: {
+					__type: "tm_cpu_image_transform_settings"
+					__uuid: "5cfe1365-f6b6-ef43-1e06-7cae0afc98b7"
+					transform_name: "77ad27b4b9770d1d"
+					settings: {
+						__type: "tm_image_resizer_settings_t"
+						__uuid: "81115a25-4179-31cf-74dd-dd18e194cc23"
+						generate_mips: true
+					}
+				}
+				public: true
+				order: 2.5
+			}
+			{
+				__uuid: "a72d21fe-1da6-4457-a3a6-a93ab6d56aa4"
+				name: "compression_settings"
+				display_name: "Compression"
+				id: "input__graph_12646737135834450452__10"
+				type_hash: "a160d2705a6d57b1"
+				value_set_by_user: true
+				value: {
+					__type: "tm_cpu_image_transform_settings"
+					__uuid: "9868e1fe-8a23-7b3c-282a-111bba429446"
+					transform_name: "63889f725c6e4346"
+					settings: {
+						__type: "tm_astc_compressor_settings"
+						__uuid: "6af1020c-b22f-73f3-a441-2f63df63cde9"
+						encoding_profile: 1
+						output_block_size: 21
+						output_quality: 1
+					}
+				}
+				public: true
+				order: 4
+			}
+		]
+		outputs: [
+			{
+				__uuid: "945cb1fb-58ed-b29f-f44a-1318b103a9fd"
+				name: "ImageKTX"
+				id: "output__graph_5423838769696606014__7"
+				type_hash: "64df216c84d432e7"
+				order: 1
+			}
+		]
+	}
+}
+__asset_uuid: "e89c5f01-fe6e-fee3-6b71-b930eb0e1ceb"

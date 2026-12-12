@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "f5e11515-9267-eb1f-6684-84b32b00e839"
+models: [
+	{
+		__uuid: "78145804-bc0e-45d7-0424-a3ef4a1273d4"
+		name: "TMLWestCurve"
+		geometry: "ee5a758c-7fcb-6b28-53ee-61edfb593939"
+		bounds_min: {
+			__uuid: "e25db7f6-b5a9-9452-1434-cedd4abcc103"
+			x: 7.8670001029968262
+			z: -29.350099563598633
+		}
+		bounds_max: {
+			__uuid: "cb3c1d28-2cff-54c2-4d28-49e678c751b3"
+			x: 16.353099822998047
+			y: 0.039999999105930328
+			z: 7.7133002281188965
+		}
+	}
+]
+__asset_uuid: "53c9e07c-1297-b7a2-2bfa-058df65908ce"

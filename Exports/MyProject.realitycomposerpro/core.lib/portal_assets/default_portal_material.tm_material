@@ -1,0 +1,68 @@
+__type: "tm_material"
+__uuid: "026179ac-52c0-440f-32ac-7d89580da7e1"
+shader: {
+	__uuid: "84178eb4-63a7-5184-9a93-ad06704bc556"
+	asset_path: "engine:portal.rematerialdefinition"
+}
+shader_graph: {
+	__uuid: "ecc6b128-056f-b1d5-d9e5-7248242fe532"
+	graph: {
+		__uuid: "93e4a855-0ec3-ba68-5671-4c3250a75119"
+		nodes: [
+			{
+				__uuid: "8f45969e-9f67-c9cb-e3fa-a7d7cffc6163"
+				type: "tm_output_node"
+				position: {
+					__uuid: "e419ed25-47e7-2c82-4df4-521321c8bfa8"
+					x: 157.43536376953125
+					y: -36.5
+				}
+			}
+			{
+				__uuid: "10216ba9-0bc3-898e-d192-6f51955c5cb5"
+				type: "ND_realitykit_portal_surface_shader"
+				position: {
+					__uuid: "21ca9d89-8626-5396-d234-f2b235612e58"
+					x: -82.777656555175781
+					y: -101.34214782714844
+				}
+			}
+		]
+		connections: [
+			{
+				__uuid: "e994cbab-087f-5920-f17f-d2d84027f3c4"
+				from_node: "10216ba9-0bc3-898e-d192-6f51955c5cb5"
+				to_node: "8f45969e-9f67-c9cb-e3fa-a7d7cffc6163"
+				from_connector_hash: "685a9889b8402b60"
+				to_connector_hash: "c324f3a437be79e3"
+			}
+		]
+		interface: {
+			__uuid: "e71a99f7-15dd-0005-ee74-210f23da70fe"
+			outputs: [
+				{
+					__uuid: "e77837e6-b4df-f6ac-5d41-e3150a602e38"
+					name: "surface"
+					display_name: "Surface Shader"
+					id: "output__surface__0"
+					type_hash: "c3f642cf65c817b8"
+				}
+				{
+					__uuid: "dc9390c7-fef2-828f-3ccc-52b07a36af04"
+					name: "vertex"
+					display_name: "Geometry Modifier"
+					id: "output__vertex__1"
+					type_hash: "84dbff90ce229699"
+					order: 1
+				}
+			]
+		}
+	}
+}
+descriptor: {
+	__uuid: "0900df60-8830-265c-f235-fa9a1fdb6d73"
+}
+__asset_uuid: "206ba0a3-52ec-6c9d-0371-71e6f513f3fb"
+__asset_thumbnail: {
+	__uuid: "2d39df51-0093-1a9a-17a3-9bfaf6f33afa"
+}

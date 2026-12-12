@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "1f241a5f-1181-1c72-2b78-361cbad39120"
+models: [
+	{
+		__uuid: "3debef01-c31a-964d-451e-b06576480ba0"
+		name: "WestToSouthEastSpine"
+		geometry: "7c4f82dc-7eca-3b6e-621c-72eed93305a8"
+		bounds_min: {
+			__uuid: "ee3d4ff3-80c1-0255-537b-4a72b69d62bb"
+			x: -75.92559814453125
+			z: -13.526300430297852
+		}
+		bounds_max: {
+			__uuid: "49a90f9d-e91b-4619-29a4-a0374e82ff9b"
+			x: 30.721099853515625
+			y: 0.039999999105930328
+			z: 17.159000396728516
+		}
+	}
+]
+__asset_uuid: "ccf56e66-1a88-d052-6fc5-e9d408a8b5c6"

@@ -1,0 +1,18 @@
+__type: "tm_texture"
+__uuid: "747e9478-c991-edcd-37fc-3db6df638387"
+source_filename: "specular.ktx"
+source_texture: "e29e28ab-12b7-deaf-b59a-b95afd32c4f4"
+transform: "b7b0c6e7fa910c27"
+color_space: {
+	__uuid: "557c10f9-9dc4-df53-a9b2-24aa61b623ee"
+	color_primary: 1
+	transfer_function: 2
+	color_model: 1
+}
+__asset_uuid: "bc187500-85f9-fe7b-e515-d4172816f593"
+__asset_labels: [
+	"e4bec38d8f73f423"
+]
+__asset_thumbnail: {
+	__uuid: "c8bc56d1-8222-3995-5219-eec776b6688d"
+}

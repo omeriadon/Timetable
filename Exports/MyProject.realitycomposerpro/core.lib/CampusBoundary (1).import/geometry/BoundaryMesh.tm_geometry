@@ -1,0 +1,202 @@
+__type: "tm_geometry"
+__uuid: "42006d9b-6f37-28d9-9de0-0f5cd0c00cb6"
+name: "BoundaryMesh"
+input_geometry: {
+	__uuid: "a2317335-8a13-e9bd-38ca-44d36e41fc21"
+	buffers: [
+		{
+			__uuid: "f04393a6-b45a-0f91-c071-bb4b1f185f86"
+			buffer: "e61fcf20-5ce2-1712-06be-35a9b62f60a1"
+		}
+		{
+			__uuid: "a25cd2b5-a0e5-93bf-21d9-0270ec487404"
+			index: 1
+			buffer: "121a59c8-aacc-60d5-782c-0db8618cdfb8"
+		}
+	]
+	channels: [
+		{
+			__uuid: "9581176b-f1e2-8e09-d323-d177f3c7c8ee"
+			semantic: 1
+			count: 216
+			buffer: "f04393a6-b45a-0f91-c071-bb4b1f185f86"
+			stride: 12
+			format: 16910368
+			primvar_name: "points"
+		}
+	]
+	indices: {
+		__uuid: "c61f29e4-48a4-6d17-6a36-4da874c76ff5"
+		semantic: 9
+		count: 420
+		buffer: "a25cd2b5-a0e5-93bf-21d9-0270ec487404"
+		stride: 2
+		format: 67108880
+	}
+}
+transform: "3865a2eea51b6038"
+transform_settings: {
+	__uuid: "1da5aa60-a7f6-6c27-b87a-ba090224a422"
+	graph: {
+		__uuid: "b1fd910f-4d42-2c74-7ecd-84a88a35cc2d"
+		interface: {
+			__uuid: "012a00b6-977d-fb84-fb24-759f138563c9"
+			inputs: [
+				{
+					__uuid: "638d1450-a99e-eb1f-27ff-337ee74937d2"
+					name: "Weld Vertices"
+					id: "weld_vertices"
+					value: {
+						__type: "tm_bool"
+						__uuid: "94dab951-83c6-6a39-61c9-49e8cfcd00cd"
+						bool: true
+					}
+					public: true
+				}
+				{
+					__uuid: "97a5988b-266a-110d-493b-4ba8646563ca"
+					name: "Generate Normals"
+					id: "generate_normals"
+					value: {
+						__type: "tm_bool"
+						__uuid: "48290769-1e2e-6589-ea4f-0cc61b181a93"
+						bool: true
+					}
+					public: true
+					order: 1
+				}
+				{
+					__uuid: "40e0ff7c-8c0e-5a5f-c9e8-b08f66729115"
+					name: "Generate Tangents"
+					id: "generate_tangents"
+					value: {
+						__type: "tm_bool"
+						__uuid: "d2dc5c32-de9a-3c8d-e94d-53a3b680f369"
+						bool: true
+					}
+					public: true
+					order: 2.0999999046325684
+				}
+				{
+					__uuid: "8eb05e5b-f177-08fa-7c37-f6d1bbddc984"
+					name: "Lightmap Settings"
+					id: "lightmap_settings"
+					value: {
+						__type: "tm_lightmap_geometry_settings"
+						__uuid: "2a04443e-ab25-b5d9-46e8-105b29cf4dca"
+						source_uvs: 1
+						resolution_scale: 1
+					}
+					public: true
+					order: 3
+				}
+				{
+					__uuid: "0fac92db-4e22-a8ef-2654-83c70e85d6eb"
+					name: "Replace Existing Normals"
+					id: "replace_existing_normals"
+					value: {
+						__type: "tm_bool"
+						__uuid: "1bd83d77-df4b-8fc7-193f-b4b5ec613dce"
+					}
+					public: true
+					order: 2
+				}
+				{
+					__uuid: "5647ae7a-7bbe-5a36-c28a-11cba860a7cb"
+					name: "Optimize Vertex Cache"
+					id: "optimize_vertex_cache"
+					value: {
+						__type: "tm_bool"
+						__uuid: "bd84e794-8a20-f6c2-4dd3-981c29862f31"
+						bool: true
+					}
+					public: true
+					order: 2.0999999046325684
+				}
+				{
+					__uuid: "921ab939-446c-4c2e-d58e-6eace64395c4"
+					name: "Primvar Filter"
+					id: "primvar_filters"
+					value: {
+						__type: "tm_primvar_filter_set"
+						__uuid: "442e3f1b-2115-b660-2dfc-35f71b7b6bc6"
+					}
+					public: true
+					order: 5
+				}
+				{
+					__uuid: "06076af5-2e74-47d4-477c-b0a7821007fd"
+					name: "Primvars"
+					id: "primvar_settings"
+					value: {
+						__type: "tm_primvar_settings_set"
+						__uuid: "30a616a7-fcb3-1530-db92-59409d38e0b4"
+						set: [
+							{
+								__uuid: "3c30e068-e7a0-86f2-4e95-7b7bd9f40e9d"
+								channel: "9581176b-f1e2-8e09-d323-d177f3c7c8ee"
+							}
+						]
+					}
+					public: true
+					order: 6
+				}
+				{
+					__uuid: "6bcc1cd5-f528-7727-d27f-54b7ad1587aa"
+					name: "Retain Original Mesh"
+					id: "retain_original_mesh"
+					value: {
+						__type: "tm_mesh_descriptor_reference"
+						__uuid: "503af623-ba83-7b11-4e7a-44227ea0ad56"
+						mesh_descriptor: "32501c83-dcc7-c2ab-9fcc-6111267eea55"
+					}
+				}
+			]
+		}
+	}
+}
+output_geometry: {
+	__uuid: "08748720-9b3f-8f39-d384-4654cfc0f94a"
+	buffers: [
+		{
+			__uuid: "6b6b7292-de27-d544-519f-59ec28601890"
+		}
+		{
+			__uuid: "6e25a450-dc95-f49d-848e-1392b0eabc66"
+			index: 1
+		}
+		{
+			__uuid: "43b61318-7e59-4e60-9372-b0ad0a673608"
+			index: 2
+		}
+	]
+	channels: [
+		{
+			__uuid: "4d51892e-ee1e-6529-1e2c-238c908cd5a0"
+			semantic: 1
+			count: 72
+			buffer: "6b6b7292-de27-d544-519f-59ec28601890"
+			stride: 12
+			format: 16910368
+			primvar_name: "points"
+		}
+		{
+			__uuid: "e730f5d8-2b94-92d9-4e66-feced14a9637"
+			semantic: 2
+			count: 72
+			buffer: "43b61318-7e59-4e60-9372-b0ad0a673608"
+			stride: 12
+			format: 16910368
+		}
+	]
+	indices: {
+		__uuid: "b27cd351-47c6-9072-881f-4818592ab112"
+		semantic: 9
+		count: 420
+		buffer: "6e25a450-dc95-f49d-848e-1392b0eabc66"
+		stride: 2
+		format: 67108880
+	}
+}
+validity_hash: "9f16f48803eaf847"
+__asset_uuid: "b0e10376-ba5b-dbf1-09c0-6d0a940beef8"

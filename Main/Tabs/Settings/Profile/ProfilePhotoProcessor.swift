@@ -48,11 +48,8 @@ enum ProfilePhotoProcessor {
 				width: visibleSide,
 				height: visibleSide
 			).integral
-			guard let cropped = image.cropping(to: cropRect) else {
-				throw ProfilePhotoSelectionError.encodingFailed
-			}
-
-			guard let colourSpace = CGColorSpace(name: CGColorSpace.sRGB),
+			guard let cropped = image.cropping(to: cropRect),
+			      let colourSpace = CGColorSpace(name: CGColorSpace.sRGB),
 			      let context = CGContext(
 			      	data: nil,
 			      	width: 1024,

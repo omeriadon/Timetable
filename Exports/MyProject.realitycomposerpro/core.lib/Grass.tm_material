@@ -1,0 +1,335 @@
+__type: "tm_material"
+__uuid: "179d98e7-80a3-5a2f-a865-be45450d2193"
+shader: {
+	__uuid: "9d415671-b672-3b25-fa64-8c13e3b62d50"
+	asset_path: "engine:pbr.rematerialdefinition"
+}
+shader_graph: {
+	__uuid: "996a8594-2553-257b-bb1c-b509218d4a8b"
+	graph: {
+		__uuid: "b50e4d81-11f7-8ea1-accc-3670c7b716a9"
+		interface: {
+			__uuid: "de31f977-0436-393b-dfc1-9a434693db42"
+			inputs: [
+				{
+					__uuid: "e9cb9eb0-e079-e5d7-57f3-62f04108b9a8"
+					name: "Inputs"
+					display_name: "Inputs"
+					id: "input__graph_12148673097342605631__1"
+					type_hash: "0db5d3820f4ba9f8"
+					public: true
+				}
+				{
+					__uuid: "c9ecd93b-500a-b042-05bb-e057137ed0f9"
+					name: "textureBaseColor"
+					display_name: "Base Color Texture"
+					id: "input__graph_12148673097342605631__2"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "99969efd-af42-2ffe-7005-8f7fbbd208fd"
+						name: "textureBaseColor"
+					}
+					public: true
+					order: 1
+				}
+				{
+					__uuid: "95d37dd7-1f92-75f5-9195-4957dc771175"
+					name: "baseColorTint"
+					display_name: "Base Color Tint"
+					id: "input__graph_12148673097342605631__3"
+					type_hash: "e319561b83260698"
+					value_set_by_user: true
+					value: {
+						__type: "tm_color_aces2065_rgba"
+						__uuid: "19dba409-f2a6-cd69-dc76-9a18fe772d02"
+						r: 0.09838537871837616
+						g: 0.19821888208389282
+						b: 0.17168654501438141
+					}
+					public: true
+					order: 2
+				}
+				{
+					__uuid: "35c2fcea-ea5d-0143-0929-c2023f767794"
+					name: "textureRoughness"
+					display_name: "Roughness Texture"
+					id: "input__graph_12148673097342605631__4"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "6d74e453-de2c-ada8-e256-2fc3ac3b9b22"
+						name: "textureRoughness"
+					}
+					public: true
+					order: 3
+				}
+				{
+					__uuid: "db97bdae-04fe-3dee-d1ac-3d0665ab4aef"
+					name: "roughnessScale"
+					display_name: "Roughness Scale"
+					id: "input__graph_12148673097342605631__5"
+					type_hash: "6d0a4e744c45523b"
+					value_set_by_user: true
+					value: {
+						__type: "tm_float"
+						__uuid: "d764f572-04da-6483-b55c-44bbb2c45498"
+						float: 1
+					}
+					public: true
+					order: 4
+				}
+				{
+					__uuid: "97325c72-5660-1cc0-edf1-1ddd1dfcdb16"
+					name: "textureMetallic"
+					display_name: "Metallic Texture"
+					id: "input__graph_12148673097342605631__6"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "20e399c0-8f43-79c7-0ca3-9a2948be2d93"
+						name: "textureMetallic"
+					}
+					public: true
+					order: 5
+				}
+				{
+					__uuid: "f0c18c2c-a930-3062-802d-e91a9089c177"
+					name: "metallicScale"
+					display_name: "Metallic Scale"
+					id: "input__graph_12148673097342605631__7"
+					type_hash: "6d0a4e744c45523b"
+					value_set_by_user: true
+					value: {
+						__type: "tm_float"
+						__uuid: "8ea8e489-c696-2e4c-087c-b395b437cb3a"
+					}
+					public: true
+					order: 6
+				}
+				{
+					__uuid: "6e148397-6869-1c83-6f10-90bb13a53fc1"
+					name: "textureNormal"
+					display_name: "Normal Texture"
+					id: "input__graph_12148673097342605631__8"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "0d5c34e0-1477-6481-03d9-1e7b57510278"
+						name: "textureNormal"
+					}
+					public: true
+					order: 7
+				}
+				{
+					__uuid: "9b86d044-cd2d-1a58-3804-22ceb260a2dd"
+					name: "Inputs"
+					display_name: "Inputs"
+					id: "input__graph_12148673097342605631__9"
+					type_hash: "b7138700efca73f2"
+					public: true
+					order: 8
+				}
+				{
+					__uuid: "32545023-055c-4678-a1c7-ea71e3add818"
+					name: "Advanced"
+					display_name: "Advanced"
+					id: "input__graph_12148673097342605631__10"
+					type_hash: "0db5d3820f4ba9f8"
+					public: true
+					order: 9
+				}
+				{
+					__uuid: "49c21232-c3bb-23ef-3e87-0531058ec831"
+					name: "textureClearcoat"
+					display_name: "Clearcoat Texture"
+					id: "input__graph_12148673097342605631__11"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "46c6fc12-9787-c543-64c0-41a2abd0db8a"
+						name: "textureClearcoat"
+					}
+					public: true
+					order: 10
+				}
+				{
+					__uuid: "3faf2c30-f2b3-02bd-4006-28127fef5e68"
+					name: "clearcoatScale"
+					display_name: "Clearcoat Scale"
+					id: "input__graph_12148673097342605631__12"
+					type_hash: "6d0a4e744c45523b"
+					value_set_by_user: true
+					value: {
+						__type: "tm_float"
+						__uuid: "7d65b902-e5a7-93ed-c1ec-8afc6d51c1ea"
+					}
+					public: true
+					order: 11
+				}
+				{
+					__uuid: "cc4e8cbd-28a5-3530-4dcb-2f12fae1df29"
+					name: "textureClearcoatRoughness"
+					display_name: "Clearcoat Roughness Texture"
+					id: "input__graph_12148673097342605631__13"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "9f075670-7448-7662-b7ea-48145abc37e2"
+						name: "textureClearcoatRoughness"
+					}
+					public: true
+					order: 12
+				}
+				{
+					__uuid: "bedbb70a-d6d6-bd9a-8414-cf8827a0e398"
+					name: "clearcoatRoughnessScale"
+					display_name: "Clearcoat Roughness Scale"
+					id: "input__graph_12148673097342605631__14"
+					type_hash: "6d0a4e744c45523b"
+					value_set_by_user: true
+					value: {
+						__type: "tm_float"
+						__uuid: "a7a6b130-ff26-c8d9-c8e4-363d32cfab43"
+						float: 0.0099999997764825821
+					}
+					public: true
+					order: 13
+				}
+				{
+					__uuid: "c0728580-5033-9ba7-a4f7-77494287aa4a"
+					name: "textureEmissive"
+					display_name: "Emissive Texture"
+					id: "input__graph_12148673097342605631__15"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "8c95c196-c8b7-7324-677a-dd18c1ce7876"
+						name: "textureEmissive"
+					}
+					public: true
+					order: 14
+				}
+				{
+					__uuid: "ae2ea376-8f66-4b64-f490-979183bdfdc4"
+					name: "emissiveColor"
+					display_name: "Emissive Color"
+					id: "input__graph_12148673097342605631__16"
+					type_hash: "41bbffb01e9d905f"
+					value_set_by_user: true
+					value: {
+						__type: "tm_color_aces2065_rgb"
+						__uuid: "2bdee0b7-c653-1af6-fbd4-7bd8f7570fdf"
+						r: 0
+						g: 0
+						b: 0
+					}
+					public: true
+					order: 15
+				}
+				{
+					__uuid: "f2e99e03-a6e3-18a4-94af-1241088bbe28"
+					name: "textureSpecular"
+					display_name: "Specular Texture"
+					id: "input__graph_12148673097342605631__17"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "72a2fce1-a142-09df-00ea-1a10ba3de08a"
+						name: "textureSpecular"
+					}
+					public: true
+					order: 16
+				}
+				{
+					__uuid: "78ae24d7-9a00-9dcf-2dc4-b41bbe00f0b8"
+					name: "specularScale"
+					display_name: "Specular Scale"
+					id: "input__graph_12148673097342605631__18"
+					type_hash: "6d0a4e744c45523b"
+					value_set_by_user: true
+					value: {
+						__type: "tm_float"
+						__uuid: "7b55b051-8cdc-6db1-fa28-0de8b17b2239"
+						float: 0.5
+					}
+					public: true
+					order: 17
+				}
+				{
+					__uuid: "94b437c3-7b2c-b59f-99d0-8619bf5f25bd"
+					name: "textureAmbientOcclusion"
+					display_name: "Ambient Occlusion Texture"
+					id: "input__graph_12148673097342605631__19"
+					type_hash: "c0f0b0d37d0844de"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_resource"
+						__uuid: "d39a2a18-cd31-d2be-294f-00c46589105e"
+						name: "textureAmbientOcclusion"
+					}
+					public: true
+					order: 18
+				}
+				{
+					__uuid: "1033bb2b-2272-56ea-88b6-c4f42b30abcd"
+					name: "blending"
+					display_name: "Blending"
+					id: "input__graph_12148673097342605631__20"
+					type_hash: "7bdc1e8cf3264b47"
+					value_set_by_user: true
+					value: {
+						__type: "tm_material_blending"
+						__uuid: "5295a599-d844-ca77-e8a5-b13dbdd388ff"
+					}
+					public: true
+					order: 19
+				}
+				{
+					__uuid: "6c4eb16f-995f-ec39-a7ac-7b4c08792fe7"
+					name: "opacityThreshold"
+					display_name: "Opacity Threshold"
+					id: "input__graph_12148673097342605631__21"
+					type_hash: "6d0a4e744c45523b"
+					value_set_by_user: true
+					value: {
+						__type: "tm_float"
+						__uuid: "5694f827-dae2-bf54-1d9b-2dadc7c5932c"
+					}
+					public: true
+					order: 20
+					metadata: [
+						{
+							__type: "tm_graph_optional_input_metadata"
+							__uuid: "eae768dc-9057-621e-883f-b9d3bbdb6804"
+						}
+					]
+				}
+				{
+					__uuid: "e004b16f-37a4-0081-b7db-91afd9ed3331"
+					name: "Advanced"
+					display_name: "Advanced"
+					id: "input__graph_12148673097342605631__22"
+					type_hash: "b7138700efca73f2"
+					public: true
+					order: 21
+				}
+			]
+		}
+	}
+}
+descriptor: {
+	__uuid: "d2cc8f13-9a1c-8d66-0020-d8ed50f6e4ba"
+}
+__asset_uuid: "f5610e64-18b3-750b-5085-1bf8a1988d60"
+__asset_thumbnail: {
+	__uuid: "deab592c-019d-15fa-9ff0-e6b504c61971"
+}

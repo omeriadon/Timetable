@@ -1,0 +1,20 @@
+__type: "tm_mesh_resource"
+__uuid: "8fa78646-bc88-b0bb-dd70-2dfb0808c261"
+models: [
+	{
+		__uuid: "099ff1ae-fe71-7569-c568-bcadf326365a"
+		name: "BoundaryMesh"
+		geometry: "42006d9b-6f37-28d9-9de0-0f5cd0c00cb6"
+		bounds_min: {
+			__uuid: "882ea39c-b0bd-dde6-cf63-035ee92c03f0"
+			y: -0.029999999329447746
+		}
+		bounds_max: {
+			__uuid: "0ebdd606-8249-27f8-3339-ec877e72874b"
+			x: 16
+			y: 0.029999999329447746
+			z: 6
+		}
+	}
+]
+__asset_uuid: "b8efe661-07de-7f21-858b-1f591879b39c"

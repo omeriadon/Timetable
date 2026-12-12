@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "21d20298-029b-550c-c0dd-380f82319b68"
+models: [
+	{
+		__uuid: "46abeaad-6dcd-851b-6006-e0abd93c35bd"
+		name: "NorthEastHook"
+		geometry: "e0bbc7f3-1738-134c-7307-6bdcd765f03b"
+		bounds_min: {
+			__uuid: "924d6cb1-35fc-526f-a1a3-1d0d2dca0513"
+			x: 36.928001403808594
+			z: -29.349300384521484
+		}
+		bounds_max: {
+			__uuid: "515f3aff-bf64-4161-224a-1f732eab0286"
+			x: 48.721000671386719
+			y: 0.039999999105930328
+			z: -18.601800918579102
+		}
+	}
+]
+__asset_uuid: "87d7d68c-dded-c51a-9933-7d56e0629afa"

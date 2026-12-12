@@ -263,9 +263,9 @@ struct OnboardingView: View {
 				kind: .calendarPermission,
 				isVisible: {
 					#if DEBUG
-						return true
+						true
 					#else
-						return !calendarGranted
+						!calendarGranted
 					#endif
 				}()
 			),
@@ -278,9 +278,9 @@ struct OnboardingView: View {
 				kind: .notifications,
 				isVisible: {
 					#if DEBUG
-						return true
+						true
 					#else
-						return !notificationGranted
+						!notificationGranted
 					#endif
 				}()
 			),

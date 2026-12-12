@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "cfe0b1b5-b836-90f7-b3c2-53c5216bf605"
+models: [
+	{
+		__uuid: "03359ecc-f151-a5ec-2d63-092312e564a9"
+		name: "NorthEastLoop"
+		geometry: "39822501-2e52-5042-79bb-37700e3bf63a"
+		bounds_min: {
+			__uuid: "b138a7d0-a8e6-bae9-469c-edff6e029800"
+			x: 53.006401062011719
+			z: -28.945999145507813
+		}
+		bounds_max: {
+			__uuid: "c2629799-5e47-dec5-75d2-ab7508b387d7"
+			x: 66.161399841308594
+			y: 0.039999999105930328
+			z: -12.224699974060059
+		}
+	}
+]
+__asset_uuid: "8ad3ff78-4bf0-f803-c923-12081eaab91c"

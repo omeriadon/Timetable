@@ -238,10 +238,7 @@ final class SessionStore {
 	}
 
 	private func apply(_ response: TokenResponse, bootstrap: Bool) async throws {
-		guard KeychainManager.save(string: response.accessToken, forKey: accessTokenKey) else {
-			throw SessionStoreError.credentialPersistenceFailed
-		}
-		guard KeychainManager.save(string: response.refreshToken, forKey: refreshTokenKey) else {
+		guard KeychainManager.save(string: response.accessToken, forKey: accessTokenKey), KeychainManager.save(string: response.refreshToken, forKey: refreshTokenKey) else {
 			throw SessionStoreError.credentialPersistenceFailed
 		}
 		let profile = persist(response.user)

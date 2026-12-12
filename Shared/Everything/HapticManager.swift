@@ -31,19 +31,19 @@ final class HapticManager {
 		#if os(iOS)
 			switch event {
 				case .button, .selection:
-				let generator = UISelectionFeedbackGenerator()
-				generator.prepare()
-				generator.selectionChanged()
+					let generator = UISelectionFeedbackGenerator()
+					generator.prepare()
+					generator.selectionChanged()
 				case .success, .warning, .error:
-				let generator = UINotificationFeedbackGenerator()
-				generator.prepare()
-				let type: UINotificationFeedbackGenerator.FeedbackType = switch event {
-					case .success: .success
-					case .warning: .warning
-					case .error: .error
-					default: .success
-				}
-				generator.notificationOccurred(type)
+					let generator = UINotificationFeedbackGenerator()
+					generator.prepare()
+					let type: UINotificationFeedbackGenerator.FeedbackType = switch event {
+						case .success: .success
+						case .warning: .warning
+						case .error: .error
+						default: .success
+					}
+					generator.notificationOccurred(type)
 			}
 		#elseif os(watchOS)
 			let type: WKHapticType = switch event {

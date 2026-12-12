@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "21fb8c41-44eb-36bd-2f59-6c128ed56e08"
+models: [
+	{
+		__uuid: "8382a594-3ae6-acf0-6003-028722009f0f"
+		name: "OvalWestDivider"
+		geometry: "0e387a76-d939-d426-c63e-f0e1acaddb30"
+		bounds_min: {
+			__uuid: "afb84f6d-53a1-aa1a-708a-5729bf6b7bf9"
+			x: -35.966098785400391
+			z: -28.38129997253418
+		}
+		bounds_max: {
+			__uuid: "4e1ad0ed-4a30-0124-64b3-a5e4154ec571"
+			x: -34.504600524902344
+			y: 0.039999999105930328
+			z: -7.8685002326965332
+		}
+	}
+]
+__asset_uuid: "0bcfaa6a-2071-91d5-9a93-bbf70b7e29bd"

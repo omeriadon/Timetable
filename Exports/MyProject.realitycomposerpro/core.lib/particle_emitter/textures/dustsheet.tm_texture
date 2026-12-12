@@ -1,0 +1,33 @@
+__type: "tm_texture"
+__uuid: "b8a01bb6-adcd-7925-d2cd-7b1aafd8b7ac"
+source_filename: ""
+source_texture: "15227bc9-cb02-2e7f-5fc0-c3f58a3aaa78"
+transform: "dbdb0d4a0b9144f5"
+transform_settings: {
+	__uuid: "51081044-d3be-c243-7cd1-937aab4a3f6e"
+	__prototype_type: "tm_creation_graph"
+	__prototype_uuid: "9eee8001-52a4-671e-193e-13b33cb6c233"
+	graph: {
+		__uuid: "91d3f31f-190a-b442-3206-d1de0e72b7e5"
+		__prototype_type: "tm_graph"
+		__prototype_uuid: "311e84c2-053c-4beb-0569-d8aac8083cd2"
+		interface: {
+			__uuid: "f258c503-51dc-f1bd-5ed6-db6be70aa4e1"
+			__prototype_type: "tm_graph_interface"
+			__prototype_uuid: "80ed42b0-003f-1504-072c-3ea14241dccf"
+		}
+	}
+}
+color_space: {
+	__uuid: "e902c774-e56f-f6d2-824d-13dddb6958ca"
+	color_primary: 1
+	transfer_function: 2
+	color_model: 1
+}
+__asset_uuid: "1a13cd3c-e5d8-efb7-aaca-abce4eac3ed4"
+__asset_labels: [
+	"e4bec38d8f73f423"
+]
+__asset_thumbnail: {
+	__uuid: "2bb93138-0495-3cc6-3c92-6cc28354c0bb"
+}

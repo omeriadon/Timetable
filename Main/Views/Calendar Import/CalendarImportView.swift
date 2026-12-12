@@ -138,10 +138,7 @@ struct CalendarImportView: View {
 		errorResetTask?.cancel()
 		errorResetTask = Task {
 			try? await Task.sleep(for: .seconds(4))
-			guard !Task.isCancelled else {
-				return
-			}
-			guard case .error = calendarImportStatus, calendarImportStep == .error(error) else {
+			guard !Task.isCancelled, case .error = calendarImportStatus, calendarImportStep == .error(error) else {
 				return
 			}
 			calendarImportStatus = .loading

@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "24f593de-418d-be03-6b8d-0da0f0aba5ac"
+models: [
+	{
+		__uuid: "722c7482-910d-3945-001b-2c3bba3273be"
+		name: "EmbletonPerimeter"
+		geometry: "28a3590b-aa01-01df-f622-9782b01feb78"
+		bounds_min: {
+			__uuid: "23a2bff2-d5cb-df3c-fb2e-963ba3ee759b"
+			x: -43.961601257324219
+			z: 6.0116000175476074
+		}
+		bounds_max: {
+			__uuid: "d59c9fac-7464-7326-9994-bf40a5d95202"
+			x: -30.710800170898438
+			y: 0.039999999105930328
+			z: 24.726800918579102
+		}
+	}
+]
+__asset_uuid: "b460e04e-3fcd-72bc-6f3b-ea3fc849375b"

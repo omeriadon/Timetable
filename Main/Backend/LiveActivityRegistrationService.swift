@@ -59,16 +59,13 @@ final class LiveActivityRegistrationService {
 		if requestStartIfNeeded {
 			pendingCurrentActivityRequest = true
 		}
-		if let token = Activity<SchoolDayActivityAttributes>.pushToStartToken {
-			if await uploadLiveActivityPushToStartToken(token) {
-				await fulfillCurrentActivityRequestIfNeeded()
-			}
+		if let token = Activity<SchoolDayActivityAttributes>.pushToStartToken, await uploadLiveActivityPushToStartToken(token) {
+			await fulfillCurrentActivityRequestIfNeeded()
 		}
 	}
 
 	func removeLiveActivityToken() async {
-		guard Platform.current == .iOS else { return }
-		guard SessionStore.shared.isAuthenticated else { return }
+		guard Platform.current == .iOS, SessionStore.shared.isAuthenticated else { return }
 		do {
 			try await networkManager.send(
 				.v1LiveActivityTokenDelete,
@@ -311,8 +308,7 @@ final class LiveActivityRegistrationService {
 		for activity in Activity<SchoolDayActivityAttributes>.activities {
 			let attributes = activity.attributes
 			let isDebugActivity = attributes.isDebug == true || attributes.schoolDate.hasPrefix("debug-")
-			guard !isDebugActivity else { continue }
-			guard attributes.schoolDate != today || currentMinute >= dismissal else { continue }
+			guard !isDebugActivity, attributes.schoolDate != today || currentMinute >= dismissal else { continue }
 
 			await activity.end(nil, dismissalPolicy: .immediate)
 		}

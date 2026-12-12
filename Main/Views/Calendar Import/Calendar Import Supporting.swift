@@ -110,11 +110,7 @@ func matchEventsToTimeSlots(_ events: [EKEvent]) async throws -> [Subject] {
 		let day = weekday - 2
 		let dayStart = calendar.startOfDay(for: event.startDate)
 		let normalizedTitle = normalizedImportedSubjectName(title)
-		guard !normalizedTitle.isEmpty else {
-			continue
-		}
-
-		guard let matchedSlot = timeSlots.first(where: { slot in
+		guard !normalizedTitle.isEmpty, let matchedSlot = timeSlots.first(where: { slot in
 			guard
 				let slotStart = calendar.date(bySettingHour: slot.startHour, minute: slot.startMinute, second: 0, of: dayStart),
 				let slotEnd = calendar.date(bySettingHour: slot.endHour, minute: slot.endMinute, second: 0, of: dayStart)

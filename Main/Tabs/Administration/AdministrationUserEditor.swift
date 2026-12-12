@@ -266,11 +266,7 @@ private struct AdministrationJSONText: View {
 
 private enum AdministrationJSONFormatter {
 	static func rootRows(from json: String) -> [AdministrationJSONRow]? {
-		guard let value = value(from: json) else {
-			return nil
-		}
-
-		guard let rows = childRows(from: value, parentID: "root"), !rows.isEmpty else {
+		guard let value = value(from: json), let rows = childRows(from: value, parentID: "root"), !rows.isEmpty else {
 			return nil
 		}
 
@@ -301,11 +297,7 @@ private enum AdministrationJSONFormatter {
 	}
 
 	static func value(from json: String) -> Any? {
-		guard let data = json.data(using: .utf8) else {
-			return nil
-		}
-
-		guard let object = try? JSONSerialization.jsonObject(with: data) else {
+		guard let data = json.data(using: .utf8), let object = try? JSONSerialization.jsonObject(with: data) else {
 			return nil
 		}
 

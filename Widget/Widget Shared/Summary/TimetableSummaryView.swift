@@ -288,22 +288,19 @@ enum WidgetProfilePhotoCache {
 		}
 
 		guard let directory = FileManager.default.containerURL(
-			forSecurityApplicationGroupIdentifier: SharedDefaultsStore.suiteName
-		)?.appending(path: "ProfileImages", directoryHint: .isDirectory),
-			let files = try? FileManager.default.contentsOfDirectory(
-				at: directory,
-				includingPropertiesForKeys: nil
-			),
-			let file = files.first(where: {
-				$0.lastPathComponent.hasPrefix(
-					"\(metadata.checksum)-\(metadata.revision)-"
-				)
-			}),
-			let data = try? Data(contentsOf: file)
-		else {
-			return nil
-		}
-		guard let source = CGImageSourceCreateWithData(data as CFData, nil),
+		      	forSecurityApplicationGroupIdentifier: SharedDefaultsStore.suiteName
+		      )?.appending(path: "ProfileImages", directoryHint: .isDirectory),
+		      let files = try? FileManager.default.contentsOfDirectory(
+		      	at: directory,
+		      	includingPropertiesForKeys: nil
+		      ),
+		      let file = files.first(where: {
+		      	$0.lastPathComponent.hasPrefix(
+		      		"\(metadata.checksum)-\(metadata.revision)-"
+		      	)
+		      }),
+		      let data = try? Data(contentsOf: file),
+		      let source = CGImageSourceCreateWithData(data as CFData, nil),
 		      let image = CGImageSourceCreateImageAtIndex(source, 0, nil)
 		else {
 			return nil

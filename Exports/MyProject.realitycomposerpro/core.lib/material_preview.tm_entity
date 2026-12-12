@@ -1,0 +1,35 @@
+__type: "tm_entity"
+__uuid: "95178f71-aead-9e8c-2712-123f5880d40a"
+name: ""
+components: [
+	{
+		__type: "tm_transform_component"
+		__uuid: "65eff2ba-ff7e-94e5-caf9-8efcb5ce9cef"
+		local_position_double: {
+			__uuid: "d5072369-e826-9a46-2bd8-7684acc42237"
+		}
+		local_rotation: {
+			__uuid: "8cb9213a-e0b7-587a-c44f-a8eefa7fd395"
+		}
+		local_scale: {
+			__uuid: "97f57957-3f26-a226-7554-1cde2c8dba28"
+		}
+	}
+	{
+		__type: "tm_model_component"
+		__uuid: "c57e6c07-7d81-c8d1-481f-a84ccdba26fd"
+		type: 1
+		mesh_resource: {
+			__type: "tm_sphere_mesh_resource"
+			__uuid: "2afbf8ce-1008-7f44-d405-d7145fc59a56"
+			radius: 1
+		}
+		materials: [
+			{
+				__uuid: "f2a4aeae-63c2-98a4-86c3-dd0cd9076cd3"
+				material: "42ca87dc-f90b-5c24-aa37-b220976cba76"
+			}
+		]
+	}
+]
+__asset_uuid: "be135f1a-5e40-2b38-6222-daa73ab73315"

@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "42d3de18-4515-af07-ec64-b92ea39e3de0"
+models: [
+	{
+		__uuid: "e44fa3b6-2f16-1f1a-3ea5-b1da17ec086e"
+		name: "GardhamWestSpur"
+		geometry: "6f85c10a-4898-fe1b-1a55-5b15a404440e"
+		bounds_min: {
+			__uuid: "0556ffc9-6e69-a17a-87c6-218765787f2d"
+			x: -56.876598358154297
+			z: -30.803199768066406
+		}
+		bounds_max: {
+			__uuid: "b6d79776-2474-2507-84a4-7b9324ac5069"
+			x: -54.612598419189453
+			y: 0.039999999105930328
+			z: -11.10099983215332
+		}
+	}
+]
+__asset_uuid: "499418b1-2c32-827e-7af8-58bbe12de449"

@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "5193aaac-214c-b862-c5d8-431902a7c8b9"
+models: [
+	{
+		__uuid: "f561d5de-ad5a-0611-29c1-cd7d110140b5"
+		name: "MillsEastSpur"
+		geometry: "bb1d7ffb-6462-7919-2a98-c066319739fb"
+		bounds_min: {
+			__uuid: "a7cf7d1c-eb08-7a57-37be-6af5bcd8d941"
+			x: -40.086700439453125
+			z: -18.532699584960938
+		}
+		bounds_max: {
+			__uuid: "002958aa-1f8a-e70e-14dd-d171ef1f58cf"
+			x: -34.585300445556641
+			y: 0.039999999105930328
+			z: -17.632699966430664
+		}
+	}
+]
+__asset_uuid: "467be148-c0c9-1979-deb1-63919a9894e0"

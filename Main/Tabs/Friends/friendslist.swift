@@ -28,84 +28,84 @@ struct FriendsView: View {
 				searchableContent
 			}
 		}
-			.appPaperBackground()
-			.animation(.easeInOut, value: filteredFriends.map(\.id))
-			.scrollEdgeEffect()
-			.appNavigationTitle("Friends", style: .main, accent: true)
-			.toolbar {
-				ToolbarItem(placement: .topBarLeading) {
-					Button("Friend requests", systemImage: incomingFriendRequests.isEmpty ? "bell" : "bell.badge") {
-						if presentation == .iOS {
-							sheet = .requests
-						} else {
-							router.navigate(to: .friends(.requests))
-						}
-					}
-					.labelStyle(.iconOnly)
-					.badge(incomingFriendRequests.count)
-					.accessibilityValue(incomingFriendRequests.isEmpty ? "No pending requests" : "\(incomingFriendRequests.count) pending requests")
-				}
-				ToolbarItem(placement: .topBarTrailing) {
-					Button("Add friend", systemImage: "person.badge.plus") {
-						if presentation == .iOS {
-							sheet = .addFriend
-						} else {
-							router.navigate(to: .friends(.addFriend))
-						}
-					}
-					.labelStyle(.iconOnly)
-				}
-			}
-			.task { await refresh() }
-			.popover(item: $sheet) { sheet in
-				Group {
-					switch sheet {
-						case .addFriend:
-							AddFriendSheet(close: { self.sheet = nil })
-								.presentationDetents([.large])
-								.presentationDragIndicator(.hidden)
-								.frame(iOS: .init(), macOS: .init(width: 620, height: 700))
-						case .requests:
-							FriendRequestsSheet(close: { self.sheet = nil })
-								.presentationDetents([.fraction(0.6), .large])
-								.presentationDragIndicator(.hidden)
-								.frame(iOS: .init(), macOS: .init(width: 620, height: 700))
+		.appPaperBackground()
+		.animation(.easeInOut, value: filteredFriends.map(\.id))
+		.scrollEdgeEffect()
+		.appNavigationTitle("Friends", style: .main, accent: true)
+		.toolbar {
+			ToolbarItem(placement: .topBarLeading) {
+				Button("Friend requests", systemImage: incomingFriendRequests.isEmpty ? "bell" : "bell.badge") {
+					if presentation == .iOS {
+						sheet = .requests
+					} else {
+						router.navigate(to: .friends(.requests))
 					}
 				}
-				.presentationCompactAdaptation(.sheet)
+				.labelStyle(.iconOnly)
+				.badge(incomingFriendRequests.count)
+				.accessibilityValue(incomingFriendRequests.isEmpty ? "No pending requests" : "\(incomingFriendRequests.count) pending requests")
 			}
-			.sheet(item: $selectedFriend) { friend in
-				FriendDetailView(friend: friend, close: { selectedFriend = nil })
-					.navigationTransition(
-						.zoom(sourceID: friendTransitionID(friend), in: friendSheetNamespace)
-					)
-					.appPaperPresentation()
-			}
-			.sheet(isPresented: $showsLocationStatusSheet) {
-				LocationStatusWhatsNewSheet {
-					showsLocationStatusSheet = false
-					hasSeenLocationStatusWhatsNew = true
+			ToolbarItem(placement: .topBarTrailing) {
+				Button("Add friend", systemImage: "person.badge.plus") {
+					if presentation == .iOS {
+						sheet = .addFriend
+					} else {
+						router.navigate(to: .friends(.addFriend))
+					}
 				}
-				.presentationDetents([.large])
-				.presentationDragIndicator(.hidden)
+				.labelStyle(.iconOnly)
+			}
+		}
+		.task { await refresh() }
+		.popover(item: $sheet) { sheet in
+			Group {
+				switch sheet {
+					case .addFriend:
+						AddFriendSheet(close: { self.sheet = nil })
+							.presentationDetents([.large])
+							.presentationDragIndicator(.hidden)
+							.frame(iOS: .init(), macOS: .init(width: 620, height: 700))
+					case .requests:
+						FriendRequestsSheet(close: { self.sheet = nil })
+							.presentationDetents([.fraction(0.6), .large])
+							.presentationDragIndicator(.hidden)
+							.frame(iOS: .init(), macOS: .init(width: 620, height: 700))
+				}
+			}
+			.presentationCompactAdaptation(.sheet)
+		}
+		.sheet(item: $selectedFriend) { friend in
+			FriendDetailView(friend: friend, close: { selectedFriend = nil })
+				.navigationTransition(
+					.zoom(sourceID: friendTransitionID(friend), in: friendSheetNamespace)
+				)
 				.appPaperPresentation()
+		}
+		.sheet(isPresented: $showsLocationStatusSheet) {
+			LocationStatusWhatsNewSheet {
+				showsLocationStatusSheet = false
+				hasSeenLocationStatusWhatsNew = true
 			}
-			.onAppear {
-				if !hasSeenLocationStatusWhatsNew {
-					showsLocationStatusSheet = true
-				}
+			.presentationDetents([.large])
+			.presentationDragIndicator(.hidden)
+			.appPaperPresentation()
+		}
+		.onAppear {
+			if !hasSeenLocationStatusWhatsNew {
+				showsLocationStatusSheet = true
 			}
-			.onChange(of: selectedFriend) { previousFriend, currentFriend in
-				guard currentFriend == nil, let previousFriend else {
-					return
-				}
+		}
+		.onChange(of: selectedFriend) { previousFriend, currentFriend in
+			guard currentFriend == nil, let previousFriend else {
+				return
+			}
 
-				Task { @MainActor in
-					try? await Task.sleep(for: .milliseconds(100))
-					focusedFriendID = previousFriend.id
-				}
+			Task { @MainActor in
+				try? await Task.sleep(for: .milliseconds(100))
+				focusedFriendID = previousFriend.id
 			}
-			.dynamicTypeSize(.medium)
+		}
+		.dynamicTypeSize(.medium)
 	}
 
 	private var searchableContent: some View {

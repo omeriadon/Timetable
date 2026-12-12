@@ -183,14 +183,14 @@ struct TimetableApp: App {
 					}
 				#else
 					.overlay {
-							if launchIllusionVisible {
-								LaunchIllusionView {
-									launchIllusionVisible = false
-								}
-								.ignoresSafeArea()
-								.allowsHitTesting(false)
+						if launchIllusionVisible {
+							LaunchIllusionView {
+								launchIllusionVisible = false
 							}
+							.ignoresSafeArea()
+							.allowsHitTesting(false)
 						}
+					}
 				#endif
 			}
 		}

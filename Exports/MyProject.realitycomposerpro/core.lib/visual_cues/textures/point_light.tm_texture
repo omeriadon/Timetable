@@ -1,0 +1,34 @@
+__type: "tm_texture"
+__uuid: "125ca32d-3a20-fd7c-431f-f00c0d8bb271"
+source_filename: "point_light.png"
+source_texture: "7ec4ceca-1d90-8209-dde1-7b8b6ffa78f3"
+transform: "cd121f4b2c09f389"
+transform_settings: {
+	__uuid: "fa98a536-7d47-7c1e-4fe2-d74dff2a5a75"
+	__prototype_type: "tm_creation_graph"
+	__prototype_uuid: "8ecdf0e9-16ad-8a58-d16d-8f933a33ecda"
+	graph: {
+		__uuid: "32d07663-5ce7-5fc9-ec7b-92832109070f"
+		__prototype_type: "tm_graph"
+		__prototype_uuid: "af823c6b-7527-4a14-bd05-6c20cb51ca2d"
+		interface: {
+			__uuid: "51f2aded-011e-2887-510c-476213ab46c7"
+			__prototype_type: "tm_graph_interface"
+			__prototype_uuid: "9b5202ad-28dd-d1e7-0d42-59c4bd184e27"
+		}
+	}
+}
+color_space: {
+	__uuid: "2f93dc3f-efe0-569e-df8c-04462800035a"
+	color_primary: 1
+	transfer_function: 2
+	color_model: 1
+}
+__asset_uuid: "7d6d7109-7421-3d73-2e72-a596e02fca65"
+__asset_labels: [
+	"e4bec38d8f73f423"
+	"2cbc16a459dc040f"
+]
+__asset_thumbnail: {
+	__uuid: "c81ba4ea-a344-b371-82d3-748661b72201"
+}

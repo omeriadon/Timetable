@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "2d327322-d2b3-fa63-cc3b-e1c2785578da"
+models: [
+	{
+		__uuid: "01eb5b4f-698f-1e4f-1a11-90aa93ac82a0"
+		name: "EmbletonCrossPath"
+		geometry: "4e9d9d27-1c36-f6eb-ee1f-b0443b1796e8"
+		bounds_min: {
+			__uuid: "da412955-1b9a-3625-4ef8-d193d59d2c2c"
+			x: -33.951499938964844
+			z: 8.994999885559082
+		}
+		bounds_max: {
+			__uuid: "60cf5fe1-d730-d187-7b9f-d0844e50edcd"
+			x: -33.051498413085938
+			y: 0.039999999105930328
+			z: 28.946500778198242
+		}
+	}
+]
+__asset_uuid: "a5409bb8-e60e-dbf7-dc41-8656f2e4a571"

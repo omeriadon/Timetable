@@ -1,0 +1,2453 @@
+__type: "tm_creation_graph"
+__uuid: "a8859c55-d9c7-cec5-7297-b330965fef0e"
+graph: {
+	__uuid: "fdc178d8-5742-0ebb-8b0f-b84c6133eb24"
+	nodes: [
+		{
+			__uuid: "ecbdc68f-8e28-127f-c27f-ea4e3b5980ea"
+			type: "shader_sample_2d"
+			position: {
+				__uuid: "b3712331-e5fc-b330-4b3e-40a1c9bb8b20"
+				x: -469.1328125
+				y: -352.23046875
+			}
+		}
+		{
+			__uuid: "c7e40b4d-ab6e-718b-406b-5f3611a1bcdc"
+			type: "shader_input_vertex_color"
+			position: {
+				__uuid: "873a4433-ea81-d5c3-0f88-3d1705bb0c7d"
+				x: -289.5440673828125
+				y: -438.4051513671875
+			}
+		}
+		{
+			__uuid: "9e972f11-391a-1ade-37f6-c04aab6c45a6"
+			type: "shader_variable_node"
+			position: {
+				__uuid: "ca227b5b-d524-9066-0ce3-4ca2668cff9b"
+				x: -469.73370361328125
+				y: -441.98541259765625
+			}
+		}
+		{
+			__uuid: "df121270-209e-d058-b96c-5d93ae287061"
+			type: "tm_input_node"
+			position: {
+				__uuid: "4fb931bc-3b5b-52c9-f769-9bb8a7b3966b"
+				x: -1461.6602783203125
+				y: 40.696453094482422
+			}
+		}
+		{
+			__uuid: "bf4b94e7-8598-f7e5-ae7c-416969b74c4f"
+			type: "shader_mul"
+			position: {
+				__uuid: "756ffb7e-d7e1-e2d7-e977-6ea5e4098be6"
+				x: -291.95184326171875
+				y: -367.22845458984375
+			}
+		}
+		{
+			__uuid: "9ab715ad-bf20-7b0e-3241-8928de07edfb"
+			type: "shader_mul"
+			position: {
+				__uuid: "9f1f45fc-fb60-db3a-57f5-f8ab533ff9e1"
+				x: -101.26199340820313
+				y: -422.79058837890625
+			}
+		}
+		{
+			__uuid: "e803a7c2-a84d-f9da-2827-c794e0ccdb66"
+			type: "creation_graph_create_instance"
+			position: {
+				__uuid: "00ba910c-3273-e77e-a6d1-ed13885edfcf"
+				x: -870.9736328125
+				y: -318.979248046875
+			}
+		}
+		{
+			__uuid: "717ce7e8-2908-af52-3663-fe9098507035"
+			type: "creation_graph_read_instance_output"
+			position: {
+				__uuid: "ff920083-e7eb-4fa5-2f92-85a1a77877a1"
+				x: -667.499755859375
+				y: -325.98226928710938
+			}
+		}
+		{
+			__uuid: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			type: "lit_output"
+			position: {
+				__uuid: "eb3c9aab-b20c-834f-e68c-9652ef56bfdf"
+				x: 532.20367431640625
+				y: -47.756752014160156
+			}
+			settings: {
+				__type: "tm_shader_system_compiled_result"
+				__uuid: "2b2c7334-31b6-d3bc-de8d-d96b69da6571"
+			}
+		}
+		{
+			__uuid: "b25e61b7-4373-0a68-3c53-fb51339a3243"
+			type: "shader_sampler_states"
+			position: {
+				__uuid: "6db97da6-867c-dceb-8ac4-8f9e0a1411cd"
+				x: -1233.570068359375
+				y: -278.89065551757813
+			}
+		}
+		{
+			__uuid: "76843ee4-0ba7-d32e-cbe0-25f245fc26a4"
+			type: "shader_sample_2d"
+			position: {
+				__uuid: "5f05353b-c554-2332-fa95-94719c717581"
+				x: -327.60842895507813
+				y: 1470.84716796875
+			}
+		}
+		{
+			__uuid: "b3862dcb-459c-cc71-9c82-3539f33fa41e"
+			type: "tm_shader_instance_output"
+			position: {
+				__uuid: "d45fa4bb-8511-b20a-7602-4abf0056611e"
+				x: 772.1617431640625
+				y: 39.914402008056641
+			}
+		}
+		{
+			__uuid: "e4d0008c-f814-ab12-f044-9ad330606a04"
+			type: "shader_construct_float3"
+			position: {
+				__uuid: "cbf8ce51-3301-8166-33b6-1c6134db8944"
+				x: -479.2083740234375
+				y: 593.8609619140625
+			}
+		}
+		{
+			__uuid: "acf0be51-e3c1-659c-3c48-0fbde98eb174"
+			type: "shader_sample_2d"
+			position: {
+				__uuid: "f45bb9d0-ab3a-2a1a-cef4-9686121eb947"
+				x: -499.58575439453125
+				y: -61.2999267578125
+			}
+		}
+		{
+			__uuid: "2194930e-894c-1cbd-075d-e20ba3b6d944"
+			type: "shader_tspace_to_wspace"
+			position: {
+				__uuid: "dd24a819-9635-b9bb-e2b9-b73b0770169b"
+				x: -295.41690063476563
+				y: -104.58610534667969
+			}
+		}
+		{
+			__uuid: "d02d2911-2e6a-c813-3f5c-9480e6a11836"
+			type: "creation_graph_read_instance_output"
+			position: {
+				__uuid: "d8b63324-aa20-618c-9c45-05b0a88c0a84"
+				x: -880.238525390625
+				y: 727.29608154296875
+			}
+		}
+		{
+			__uuid: "2ec60ebf-3f01-f680-173e-a45b9786b2e1"
+			type: "creation_graph_create_instance"
+			position: {
+				__uuid: "22b40cf9-e94c-1753-e684-5ca11b2c2926"
+				x: -892.22332763671875
+				y: -98.616470336914063
+			}
+		}
+		{
+			__uuid: "b857912c-88a4-0eed-2f5f-397418f2812d"
+			type: "creation_graph_read_instance_output"
+			position: {
+				__uuid: "f1fa8399-eb83-b16b-5e18-bd21d652d09a"
+				x: -704.369140625
+				y: -18.497232437133789
+			}
+		}
+		{
+			__uuid: "fa6ed4c2-da96-25bc-d5b4-ee736f4dee76"
+			type: "shader_deconstruct_float4"
+			position: {
+				__uuid: "af9c193a-243a-11fe-85ac-bfdaf9e61ff3"
+				x: -96.871826171875
+				y: 1448.447998046875
+			}
+		}
+		{
+			__uuid: "51c8e187-60a6-d886-be47-faa2a13fc4c8"
+			type: "tm_subgraph_node"
+			label: "UV"
+			position: {
+				__uuid: "dbf66f7c-7ede-65f3-d2ef-0dfa15e88c88"
+				x: -847.7535400390625
+				y: 1547.4296875
+			}
+			settings: {
+				__type: "tm_subgraph_node_settings"
+				__uuid: "d16d54fd-faab-f749-eaaf-086e2231a8fb"
+				subgraph: {
+					__type: "tm_creation_graph"
+					__uuid: "1a066d23-20e3-885c-3f37-c24ea135efa4"
+					graph: {
+						__uuid: "8691fab1-cb82-0e0a-07ce-126db7146adf"
+						nodes: [
+							{
+								__uuid: "203fad99-da8b-467f-bd56-26dce43e9168"
+								type: "shader_input_uv"
+								position: {
+									__uuid: "64275ff2-dc8c-c727-7f70-1cd2863e6392"
+									x: -1850.103271484375
+									y: -122.14045715332031
+								}
+							}
+							{
+								__uuid: "485fdc78-1a8a-5a95-945f-ce59e2de3998"
+								type: "shader_deconstruct_float2"
+								position: {
+									__uuid: "b27accac-0327-f179-516e-44f184a32923"
+									x: -1657.411865234375
+									y: -122.49250793457031
+								}
+							}
+							{
+								__uuid: "5955db28-bcfe-bee6-0140-e8c3f8f63760"
+								type: "shader_construct_float2"
+								position: {
+									__uuid: "e9fb229e-0dad-e672-098c-aee54acdbfa8"
+									x: -1258.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "056dc358-93f8-3b23-4073-6ca118fc4cde"
+								type: "shader_inv"
+								position: {
+									__uuid: "c66b1eff-8ef4-86dd-9e0b-e6feeddb22ae"
+									x: -1446.3367919921875
+									y: -92.244743347167969
+								}
+							}
+							{
+								__uuid: "35f3f23c-73b6-dffd-d959-de2432a5e712"
+								type: "tm_output_node"
+								position: {
+									__uuid: "8f3cdd34-f8ba-2087-cd27-aac7ee5d7e12"
+									x: -1008.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "ff1f3449-3f58-3b2d-2699-fa4350431361"
+								type: "tm_input_node"
+								position: {
+									__uuid: "a26b22fb-c155-5922-4c4a-d1ee60b8ebde"
+									x: -2083.33447265625
+									y: -136.70779418945313
+								}
+							}
+						]
+						connections: [
+							{
+								__uuid: "4dd490ab-2b77-b1f1-f0e9-74d3891f4918"
+								from_node: "203fad99-da8b-467f-bd56-26dce43e9168"
+								to_node: "485fdc78-1a8a-5a95-945f-ce59e2de3998"
+								from_connector_hash: "153bf17b6dcaf9d2"
+								to_connector_hash: "cca15fe326a27a01"
+							}
+							{
+								__uuid: "eff4710a-0149-9711-b0a1-77fc4b7e178e"
+								from_node: "485fdc78-1a8a-5a95-945f-ce59e2de3998"
+								to_node: "5955db28-bcfe-bee6-0140-e8c3f8f63760"
+								from_connector_hash: "7c8a017db1fb3f1b"
+								to_connector_hash: "8295151af8224269"
+							}
+							{
+								__uuid: "c74ece9c-e70b-8a63-b2f1-8f685a68cad5"
+								from_node: "485fdc78-1a8a-5a95-945f-ce59e2de3998"
+								to_node: "056dc358-93f8-3b23-4073-6ca118fc4cde"
+								from_connector_hash: "64be65553e50d117"
+								to_connector_hash: "071717d2d36b6b11"
+							}
+							{
+								__uuid: "0bc13d2f-1e25-7b47-733d-ad994a8b5332"
+								from_node: "056dc358-93f8-3b23-4073-6ca118fc4cde"
+								to_node: "5955db28-bcfe-bee6-0140-e8c3f8f63760"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "9a5db2cd2c1fd6ce"
+							}
+							{
+								__uuid: "445f0c39-c21f-dea2-1c48-cb7f05f66edb"
+								from_node: "5955db28-bcfe-bee6-0140-e8c3f8f63760"
+								to_node: "35f3f23c-73b6-dffd-d959-de2432a5e712"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "8c0a98ad306ef571"
+							}
+							{
+								__uuid: "a028732c-ac06-9bd0-18f7-798fa43d7914"
+								from_node: "ff1f3449-3f58-3b2d-2699-fa4350431361"
+								to_node: "203fad99-da8b-467f-bd56-26dce43e9168"
+								from_connector_hash: "263ab8976307c233"
+								to_connector_hash: "6bb47b51ae4a21ff"
+							}
+						]
+						interface: {
+							__uuid: "9705ef52-e727-5a88-c8f8-32e72d878af0"
+							inputs: [
+								{
+									__uuid: "defe86fd-a51c-2ebf-ef0b-6270584e1185"
+									name: "Settings"
+									id: "input__graph_17713387847438477800__2"
+									type_hash: "9439713bf7051587"
+									value: {
+										__type: "shader_input_uv_node_settings"
+										__uuid: "9d3d7186-f911-96cf-9679-43888fd4d989"
+									}
+									order: 1
+								}
+							]
+							outputs: [
+								{
+									__uuid: "ecb85ebe-ae52-3975-ea0c-c579a8c61b8a"
+									name: "Float2"
+									id: "output__graph_17713387847438477800__1"
+									type_hash: "67b75db8ff10e79d"
+									order: 1
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+		{
+			__uuid: "dfd13c2e-32d5-9b60-4820-e7f454824fa7"
+			type: "tm_subgraph_node"
+			label: "UV"
+			position: {
+				__uuid: "00b10645-a0e0-50a6-4a5d-40e9b85803d6"
+				x: -856.98077392578125
+				y: -446.98211669921875
+			}
+			settings: {
+				__type: "tm_subgraph_node_settings"
+				__uuid: "7586da39-4151-1f3a-f691-054ce43fdb57"
+				subgraph: {
+					__type: "tm_creation_graph"
+					__uuid: "df54e67c-677e-85d8-bbe8-d81ffee00170"
+					graph: {
+						__uuid: "f5d29865-cf4a-a9e8-b83d-5099a11176ae"
+						nodes: [
+							{
+								__uuid: "fc028d19-6b49-4d0f-2227-4ccd1dbb2c36"
+								type: "shader_input_uv"
+								position: {
+									__uuid: "6a685bdd-32a7-d611-724e-69ad8e748452"
+									x: -1850.103271484375
+									y: -122.14045715332031
+								}
+							}
+							{
+								__uuid: "98eb6331-abe1-98f6-d02b-7bad0ad31dde"
+								type: "shader_deconstruct_float2"
+								position: {
+									__uuid: "13341428-ee98-6c6c-24c4-6591428b5874"
+									x: -1657.411865234375
+									y: -122.49250793457031
+								}
+							}
+							{
+								__uuid: "0d033feb-5e9d-222e-9ea7-98a9d6a4dbd6"
+								type: "shader_construct_float2"
+								position: {
+									__uuid: "6f9ae621-a515-4141-173f-dee0a382ad7c"
+									x: -1258.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "bd83a99e-3d35-629a-8161-1effe6057b4d"
+								type: "shader_inv"
+								position: {
+									__uuid: "44e9dc9d-0d8d-8963-ef81-a6fc383759ce"
+									x: -1446.3367919921875
+									y: -92.244743347167969
+								}
+							}
+							{
+								__uuid: "669cbc8f-426c-e34f-6ba0-bcfd0887b971"
+								type: "tm_output_node"
+								position: {
+									__uuid: "3ac5419e-c42a-6888-c389-07d8b5f354c9"
+									x: -1008.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "12df11c8-7653-5df0-8d26-e66a1c5ba415"
+								type: "tm_input_node"
+								position: {
+									__uuid: "0e5d801b-09db-ca23-1677-a7d4f80b93bd"
+									x: -2083.33447265625
+									y: -136.70779418945313
+								}
+							}
+						]
+						connections: [
+							{
+								__uuid: "323b37a0-543b-1fed-a324-66db9fa3d37d"
+								from_node: "fc028d19-6b49-4d0f-2227-4ccd1dbb2c36"
+								to_node: "98eb6331-abe1-98f6-d02b-7bad0ad31dde"
+								from_connector_hash: "153bf17b6dcaf9d2"
+								to_connector_hash: "cca15fe326a27a01"
+							}
+							{
+								__uuid: "4154f667-b3a9-9f03-fe0e-3db2c25c7286"
+								from_node: "98eb6331-abe1-98f6-d02b-7bad0ad31dde"
+								to_node: "0d033feb-5e9d-222e-9ea7-98a9d6a4dbd6"
+								from_connector_hash: "7c8a017db1fb3f1b"
+								to_connector_hash: "8295151af8224269"
+							}
+							{
+								__uuid: "7696744a-0285-dce2-c4a8-1a721a493a9a"
+								from_node: "98eb6331-abe1-98f6-d02b-7bad0ad31dde"
+								to_node: "bd83a99e-3d35-629a-8161-1effe6057b4d"
+								from_connector_hash: "64be65553e50d117"
+								to_connector_hash: "071717d2d36b6b11"
+							}
+							{
+								__uuid: "f44a6420-60d7-ef55-5b4a-e387466f0399"
+								from_node: "bd83a99e-3d35-629a-8161-1effe6057b4d"
+								to_node: "0d033feb-5e9d-222e-9ea7-98a9d6a4dbd6"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "9a5db2cd2c1fd6ce"
+							}
+							{
+								__uuid: "d9b2de36-5709-76f1-b010-0af110f952fc"
+								from_node: "0d033feb-5e9d-222e-9ea7-98a9d6a4dbd6"
+								to_node: "669cbc8f-426c-e34f-6ba0-bcfd0887b971"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "8c0a98ad306ef571"
+							}
+							{
+								__uuid: "981e934d-614b-1511-4df5-6cd8fd7981e8"
+								from_node: "12df11c8-7653-5df0-8d26-e66a1c5ba415"
+								to_node: "fc028d19-6b49-4d0f-2227-4ccd1dbb2c36"
+								from_connector_hash: "263ab8976307c233"
+								to_connector_hash: "6bb47b51ae4a21ff"
+							}
+						]
+						interface: {
+							__uuid: "445dd1b7-a050-db74-5f15-fec7b2968199"
+							inputs: [
+								{
+									__uuid: "46d09eb5-dd2f-4d01-e230-7b460695e348"
+									name: "Settings"
+									id: "input__graph_17713387847438477800__2"
+									type_hash: "9439713bf7051587"
+									value: {
+										__type: "shader_input_uv_node_settings"
+										__uuid: "c72906af-d509-e297-81eb-072baf94dc1b"
+									}
+									order: 1
+								}
+							]
+							outputs: [
+								{
+									__uuid: "dd351837-5562-1fc8-4501-dfebe40ab042"
+									name: "Float2"
+									id: "output__graph_17713387847438477800__1"
+									type_hash: "67b75db8ff10e79d"
+									order: 1
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+		{
+			__uuid: "119b3280-1bee-71b3-8a17-3f7f67bf4cbc"
+			type: "shader_mul"
+			position: {
+				__uuid: "632ceae9-1797-68b4-70a3-73fb06b06b0d"
+				x: -4.8129768371582031
+				y: 247.30230712890625
+			}
+		}
+		{
+			__uuid: "55c0f716-c000-25eb-cb38-c93337f4e525"
+			type: "shader_compile_option"
+			position: {
+				__uuid: "5551ea66-82eb-a6cf-d849-623efb0cb4b7"
+				x: -281.94781494140625
+				y: 595.9927978515625
+			}
+		}
+		{
+			__uuid: "a5ba0f64-f1e0-837b-2f52-80d803bf075f"
+			type: "shader_variable_node"
+			position: {
+				__uuid: "3d912885-16a8-6766-7bfd-ae1c68df8d4c"
+				x: -250.16349792480469
+				y: 384.3209228515625
+			}
+		}
+		{
+			__uuid: "59fa4648-bf3e-a20d-cf84-6cf78ca7eee7"
+			type: "shader_constant"
+			position: {
+				__uuid: "2cbb6d6f-0ba9-5537-ce51-0d72f94b6f15"
+				x: -488.3665771484375
+				y: 731.77191162109375
+			}
+		}
+		{
+			__uuid: "70bd3b6e-f0fa-5a1b-b9ef-ec75219d1544"
+			type: "shader_sample_2d"
+			position: {
+				__uuid: "c436a91e-17bf-f435-a6d2-2c0b9a781976"
+				x: -452.997314453125
+				y: 241.33714294433594
+			}
+		}
+		{
+			__uuid: "dceff28e-2093-c34a-9e64-427467cae916"
+			type: "creation_graph_create_instance"
+			position: {
+				__uuid: "6046e48d-0cd6-289d-4d27-f032e62d8ff2"
+				x: -869.32537841796875
+				y: 253.76080322265625
+			}
+		}
+		{
+			__uuid: "32737d64-f843-f037-0d57-a7d199953511"
+			type: "creation_graph_read_instance_output"
+			position: {
+				__uuid: "5e693fc9-26f6-badd-0d69-5c609f6d13df"
+				x: -691.4522705078125
+				y: 267.33358764648438
+			}
+		}
+		{
+			__uuid: "f69ca97d-4fd2-2113-91e5-85067bf01c48"
+			type: "shader_deconstruct_float4"
+			position: {
+				__uuid: "f033dfeb-fa18-49f1-ba25-df87e87c8012"
+				x: -243.75875854492188
+				y: 246.56744384765625
+			}
+		}
+		{
+			__uuid: "ec3491cc-4668-de7d-5662-c6c6fcc2c6f9"
+			type: "shader_variable_node"
+			position: {
+				__uuid: "7a837235-7293-36a0-54ef-9feda92cfe9c"
+				x: -286.00860595703125
+				y: 706.54876708984375
+			}
+		}
+		{
+			__uuid: "17c6ba64-4547-7070-d6ce-90e85f9636fd"
+			type: "shader_mul"
+			position: {
+				__uuid: "06485d9d-94c7-f4e5-86bd-5e1ee0affc0b"
+				x: -98.362998962402344
+				y: 633.57086181640625
+			}
+		}
+		{
+			__uuid: "02b977ae-0220-fae9-db02-91caa0a422eb"
+			type: "shader_compile_option"
+			position: {
+				__uuid: "d59ff3ff-47d5-9faf-5b56-497fb84efb94"
+				x: 79.475570678710938
+				y: 581.9581298828125
+			}
+		}
+		{
+			__uuid: "7b812126-164c-f99a-e79a-ddfd180c8d64"
+			type: "creation_graph_create_instance"
+			position: {
+				__uuid: "a09d9215-ac81-6f79-f916-38d9d850fb1c"
+				x: -895.507080078125
+				y: 609.0074462890625
+			}
+		}
+		{
+			__uuid: "bd859899-90ba-19f1-665e-5416b5ff277e"
+			type: "shader_input_normal"
+			position: {
+				__uuid: "d54d23fd-9631-85fa-0855-453219698cf0"
+				x: -292.7198486328125
+				y: 5.6122779846191406
+			}
+		}
+		{
+			__uuid: "f0736c41-b1a7-ae00-fe4e-17d9f9bb6efd"
+			type: "shader_compile_option"
+			position: {
+				__uuid: "c6149335-5753-d164-2242-118edb1fc68b"
+				x: -76.48394775390625
+				y: -76.44927978515625
+			}
+		}
+		{
+			__uuid: "75f2f2bd-d5fc-de5f-eebe-6d3a6e420b0e"
+			type: "shader_compile_option"
+			position: {
+				__uuid: "097192bd-331e-1799-ffdc-fc232e2549ce"
+				x: -285.7135009765625
+				y: 798.7750244140625
+			}
+		}
+		{
+			__uuid: "d3da3e1f-bb08-82dd-6f68-ab3aa213c3b6"
+			type: "shader_sample_2d"
+			position: {
+				__uuid: "6eece17f-f0fe-83f1-e5ee-5d4cb4379eb4"
+				x: -670.2740478515625
+				y: 597.9454345703125
+			}
+		}
+		{
+			__uuid: "56f8c530-6d45-98c9-a55a-4203f1624598"
+			type: "creation_graph_create_instance"
+			position: {
+				__uuid: "d2ad5559-2752-27b6-0150-d5b382e5c8c0"
+				x: -867.994140625
+				y: 1043.135498046875
+			}
+		}
+		{
+			__uuid: "eeeef91f-1e01-53d9-95ec-e065b589951e"
+			type: "creation_graph_read_instance_output"
+			position: {
+				__uuid: "aafa4aa9-89bf-e8b1-c3bb-922b4af72c79"
+				x: -651.5550537109375
+				y: 1041.794921875
+			}
+		}
+		{
+			__uuid: "ce59a73c-3689-36a6-2f05-dacd499f7f57"
+			type: "shader_sample_2d"
+			position: {
+				__uuid: "0cf81d43-bc82-788b-c16b-2df951462af7"
+				x: -426.08822631835938
+				y: 1029.5009765625
+			}
+		}
+		{
+			__uuid: "94d01d6f-27f4-b768-4ad1-f3a04933d744"
+			type: "shader_deconstruct_float4"
+			position: {
+				__uuid: "f1e3692c-55df-b837-d387-8850a541ab62"
+				x: -250.91311645507813
+				y: 1024.127197265625
+			}
+		}
+		{
+			__uuid: "6414631c-93c9-642f-311e-ac54fca2d9eb"
+			type: "shader_variable_node"
+			position: {
+				__uuid: "397a0df4-d8c6-c661-0e53-df9c15ef3506"
+				x: -243.05667114257813
+				y: 1187.25
+			}
+		}
+		{
+			__uuid: "4437b301-b08b-1bfe-e0d9-2db5da3043d0"
+			type: "shader_mul"
+			position: {
+				__uuid: "1bc9cd38-7fef-b83b-166b-8582314de49d"
+				x: -23.428390502929688
+				y: 1066.803466796875
+			}
+		}
+		{
+			__uuid: "62dfe39a-26ff-513a-cb2c-3471f10caac3"
+			type: "creation_graph_create_instance"
+			position: {
+				__uuid: "03d9372c-7317-15dc-a359-225cc941aae7"
+				x: -742.3924560546875
+				y: 1467.86083984375
+			}
+		}
+		{
+			__uuid: "82058f2e-873e-e79a-2377-3e49e9cd6e91"
+			type: "creation_graph_read_instance_output"
+			position: {
+				__uuid: "55874f57-8464-bd8e-f5cf-201eed30efb1"
+				x: -537.31396484375
+				y: 1469.546142578125
+			}
+		}
+		{
+			__uuid: "9c2ab413-2a83-b0c0-f230-95dd94b7b69f"
+			type: "tm_subgraph_node"
+			label: "UV"
+			position: {
+				__uuid: "280f3050-d959-3a0b-2c58-7c36fc9ed92b"
+				x: -899.23541259765625
+				y: 18.969852447509766
+			}
+			settings: {
+				__type: "tm_subgraph_node_settings"
+				__uuid: "89b62cba-2fb4-e020-4676-7b4346c393fb"
+				subgraph: {
+					__type: "tm_creation_graph"
+					__uuid: "1ec53f85-fe08-4fc0-7b1e-6e4f76dd6bb4"
+					graph: {
+						__uuid: "bb8f3b64-95bf-73f0-596a-8b0130e183b7"
+						nodes: [
+							{
+								__uuid: "218971b3-85db-f043-da79-5e97466c3d7f"
+								type: "shader_input_uv"
+								position: {
+									__uuid: "3399dc06-7856-afd1-bee5-305a8e4e4926"
+									x: -1850.103271484375
+									y: -122.14045715332031
+								}
+							}
+							{
+								__uuid: "0ca807e7-6a17-d8af-f512-52476ac18659"
+								type: "shader_deconstruct_float2"
+								position: {
+									__uuid: "811c27a3-7abb-6ae9-2a65-c0d35bcb5385"
+									x: -1657.411865234375
+									y: -122.49250793457031
+								}
+							}
+							{
+								__uuid: "51e1ecb1-36f9-acfd-7da2-2457bc1fcacf"
+								type: "shader_construct_float2"
+								position: {
+									__uuid: "b2a2fe6e-74d3-e6e1-7e10-397bf46bcb5e"
+									x: -1258.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "bae43d4e-3885-d311-8ae3-b31f1f86bf63"
+								type: "shader_inv"
+								position: {
+									__uuid: "b2dcbd85-b005-f701-a655-f04c66a7dd8d"
+									x: -1446.3367919921875
+									y: -92.244743347167969
+								}
+							}
+							{
+								__uuid: "d3255ad0-87e1-3f69-e391-02828170a350"
+								type: "tm_output_node"
+								position: {
+									__uuid: "340a5391-21df-8847-31df-424e1418bfb7"
+									x: -1008.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "8b8d1f3d-e71e-7e39-434c-710e518f5015"
+								type: "tm_input_node"
+								position: {
+									__uuid: "e435d761-ce3c-cd0f-b10a-591337d57855"
+									x: -2083.33447265625
+									y: -136.70779418945313
+								}
+							}
+						]
+						connections: [
+							{
+								__uuid: "f98c4435-d0ec-e044-de41-caaca832867e"
+								from_node: "218971b3-85db-f043-da79-5e97466c3d7f"
+								to_node: "0ca807e7-6a17-d8af-f512-52476ac18659"
+								from_connector_hash: "153bf17b6dcaf9d2"
+								to_connector_hash: "cca15fe326a27a01"
+							}
+							{
+								__uuid: "49d448c8-8fd7-7941-366b-b336cf35d42d"
+								from_node: "0ca807e7-6a17-d8af-f512-52476ac18659"
+								to_node: "51e1ecb1-36f9-acfd-7da2-2457bc1fcacf"
+								from_connector_hash: "7c8a017db1fb3f1b"
+								to_connector_hash: "8295151af8224269"
+							}
+							{
+								__uuid: "48f7b1bb-eba4-3e1b-5ff4-2e8e7bd0fb2c"
+								from_node: "0ca807e7-6a17-d8af-f512-52476ac18659"
+								to_node: "bae43d4e-3885-d311-8ae3-b31f1f86bf63"
+								from_connector_hash: "64be65553e50d117"
+								to_connector_hash: "071717d2d36b6b11"
+							}
+							{
+								__uuid: "87f50600-169a-4556-e564-d6a07837e369"
+								from_node: "bae43d4e-3885-d311-8ae3-b31f1f86bf63"
+								to_node: "51e1ecb1-36f9-acfd-7da2-2457bc1fcacf"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "9a5db2cd2c1fd6ce"
+							}
+							{
+								__uuid: "5c6b9cf5-9adf-5694-143f-2b7952847988"
+								from_node: "51e1ecb1-36f9-acfd-7da2-2457bc1fcacf"
+								to_node: "d3255ad0-87e1-3f69-e391-02828170a350"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "8c0a98ad306ef571"
+							}
+							{
+								__uuid: "3087da0a-2f53-5146-d19a-40440afa2e45"
+								from_node: "8b8d1f3d-e71e-7e39-434c-710e518f5015"
+								to_node: "218971b3-85db-f043-da79-5e97466c3d7f"
+								from_connector_hash: "263ab8976307c233"
+								to_connector_hash: "6bb47b51ae4a21ff"
+							}
+						]
+						interface: {
+							__uuid: "ef598aec-5c14-f69c-4100-2095f1bb68a7"
+							inputs: [
+								{
+									__uuid: "e1ffe040-ea26-e670-ff66-0ba3737039df"
+									name: "Settings"
+									id: "input__graph_17713387847438477800__2"
+									type_hash: "9439713bf7051587"
+									value: {
+										__type: "shader_input_uv_node_settings"
+										__uuid: "82f56cd1-a655-0237-7ff9-edde3ee66951"
+									}
+									order: 1
+								}
+							]
+							outputs: [
+								{
+									__uuid: "0a5303a9-d5ce-ffd2-aea1-c0a2fa6d44b9"
+									name: "Float2"
+									id: "output__graph_17713387847438477800__1"
+									type_hash: "67b75db8ff10e79d"
+									order: 1
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+		{
+			__uuid: "07995d03-3134-18b1-8575-36f83788b49f"
+			type: "tm_subgraph_node"
+			label: "UV"
+			position: {
+				__uuid: "77935a10-e1ff-d7c4-c7dc-e81eb7ac2d51"
+				x: -852.94482421875
+				y: 386.5848388671875
+			}
+			settings: {
+				__type: "tm_subgraph_node_settings"
+				__uuid: "37623615-c79d-e532-d379-98a7c10ccaf2"
+				subgraph: {
+					__type: "tm_creation_graph"
+					__uuid: "c33f1d10-36a7-cd68-3800-47eaf31e7770"
+					graph: {
+						__uuid: "b84d655d-8990-dc7c-2c46-7fad980e7e53"
+						nodes: [
+							{
+								__uuid: "e92b1d49-a488-f645-6a72-41ed393f438d"
+								type: "shader_input_uv"
+								position: {
+									__uuid: "1fe57f95-12b5-6b38-4473-91f2af45c994"
+									x: -1850.103271484375
+									y: -122.14045715332031
+								}
+							}
+							{
+								__uuid: "2aca0b6a-96d1-e5f8-6210-6434989389fe"
+								type: "shader_deconstruct_float2"
+								position: {
+									__uuid: "eb58962f-f830-90d4-43c0-3cad04b302e6"
+									x: -1657.411865234375
+									y: -122.49250793457031
+								}
+							}
+							{
+								__uuid: "b303342d-8cff-a35e-b89d-c5755e29ab00"
+								type: "shader_construct_float2"
+								position: {
+									__uuid: "6b7079ba-4bf2-4d12-5751-873bfe86e268"
+									x: -1258.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "d7411638-c230-7eed-d55b-f62f72aaddb6"
+								type: "shader_inv"
+								position: {
+									__uuid: "8009d3a1-14d2-4ca9-0cb1-6f149abbffe8"
+									x: -1446.3367919921875
+									y: -92.244743347167969
+								}
+							}
+							{
+								__uuid: "389e029a-6452-dc2c-f516-c4025584f1db"
+								type: "tm_output_node"
+								position: {
+									__uuid: "51f16ec0-6159-927d-729d-b31d9aac00d1"
+									x: -1008.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "cfe65836-8bd6-aa19-f36f-7e74f3e0d8a4"
+								type: "tm_input_node"
+								position: {
+									__uuid: "a4370fc4-691d-6cfd-badf-2c9a1a4d25ee"
+									x: -2083.33447265625
+									y: -136.70779418945313
+								}
+							}
+						]
+						connections: [
+							{
+								__uuid: "7c816895-443f-d374-1097-6a8b9a9bc680"
+								from_node: "e92b1d49-a488-f645-6a72-41ed393f438d"
+								to_node: "2aca0b6a-96d1-e5f8-6210-6434989389fe"
+								from_connector_hash: "153bf17b6dcaf9d2"
+								to_connector_hash: "cca15fe326a27a01"
+							}
+							{
+								__uuid: "839f2766-187b-e9d6-93da-f47bc8709639"
+								from_node: "2aca0b6a-96d1-e5f8-6210-6434989389fe"
+								to_node: "b303342d-8cff-a35e-b89d-c5755e29ab00"
+								from_connector_hash: "7c8a017db1fb3f1b"
+								to_connector_hash: "8295151af8224269"
+							}
+							{
+								__uuid: "02ed80af-6b4f-4dc8-9637-8bff9b63663d"
+								from_node: "2aca0b6a-96d1-e5f8-6210-6434989389fe"
+								to_node: "d7411638-c230-7eed-d55b-f62f72aaddb6"
+								from_connector_hash: "64be65553e50d117"
+								to_connector_hash: "071717d2d36b6b11"
+							}
+							{
+								__uuid: "42531826-432a-a04a-de1b-4150db0d8deb"
+								from_node: "d7411638-c230-7eed-d55b-f62f72aaddb6"
+								to_node: "b303342d-8cff-a35e-b89d-c5755e29ab00"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "9a5db2cd2c1fd6ce"
+							}
+							{
+								__uuid: "0a864cae-b429-6c82-4fbb-7ccd86799d02"
+								from_node: "b303342d-8cff-a35e-b89d-c5755e29ab00"
+								to_node: "389e029a-6452-dc2c-f516-c4025584f1db"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "8c0a98ad306ef571"
+							}
+							{
+								__uuid: "f0992f25-03d0-eb26-10f3-6a3c58e4b776"
+								from_node: "cfe65836-8bd6-aa19-f36f-7e74f3e0d8a4"
+								to_node: "e92b1d49-a488-f645-6a72-41ed393f438d"
+								from_connector_hash: "263ab8976307c233"
+								to_connector_hash: "6bb47b51ae4a21ff"
+							}
+						]
+						interface: {
+							__uuid: "1c24eb7e-bc91-ecaf-1d3f-76401b0451d4"
+							inputs: [
+								{
+									__uuid: "d28638e9-fc70-c45c-a9cb-9a9abf6e8bdd"
+									name: "Settings"
+									id: "input__graph_17713387847438477800__2"
+									type_hash: "9439713bf7051587"
+									value: {
+										__type: "shader_input_uv_node_settings"
+										__uuid: "4c2fa189-0766-d99d-1e63-f5cf3b730358"
+									}
+									order: 1
+								}
+							]
+							outputs: [
+								{
+									__uuid: "db098a47-a085-a4e9-85cc-b5e59bf16d8e"
+									name: "Float2"
+									id: "output__graph_17713387847438477800__1"
+									type_hash: "67b75db8ff10e79d"
+									order: 1
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+		{
+			__uuid: "a4b82250-d6a1-8319-910f-8c046300ae99"
+			type: "tm_subgraph_node"
+			label: "UV"
+			position: {
+				__uuid: "5ef2fa8a-806d-ea31-21b1-4f7c61d208a5"
+				x: -671.4388427734375
+				y: 808.80938720703125
+			}
+			settings: {
+				__type: "tm_subgraph_node_settings"
+				__uuid: "145470ea-0f6a-e8dd-b88a-1d430ddc5639"
+				subgraph: {
+					__type: "tm_creation_graph"
+					__uuid: "db3f72ed-a99c-5d9c-2c15-f73412db1625"
+					graph: {
+						__uuid: "f59d7a1e-bdee-3df7-d8ba-88c26aa483d4"
+						nodes: [
+							{
+								__uuid: "98f4abb8-1079-df05-436b-bdd71e390bf0"
+								type: "shader_input_uv"
+								position: {
+									__uuid: "deeb8c13-4a5d-5d63-fb05-0a2235ca4191"
+									x: -1850.103271484375
+									y: -122.14045715332031
+								}
+							}
+							{
+								__uuid: "4adb2dd2-21f7-de87-e2b6-e2f246f9154e"
+								type: "shader_deconstruct_float2"
+								position: {
+									__uuid: "71668f1c-2633-271f-5187-d062fa777cf0"
+									x: -1657.411865234375
+									y: -122.49250793457031
+								}
+							}
+							{
+								__uuid: "1da67b3d-e542-54b3-11f6-5588b7064675"
+								type: "shader_construct_float2"
+								position: {
+									__uuid: "495c1d71-2af2-3e1f-6d0b-eb22b0e5be9e"
+									x: -1258.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "35464e6f-ef90-7fc2-0680-d541238b9fb0"
+								type: "shader_inv"
+								position: {
+									__uuid: "f0b93a18-3524-83fd-5018-0265f5b1933b"
+									x: -1446.3367919921875
+									y: -92.244743347167969
+								}
+							}
+							{
+								__uuid: "83973741-ba20-9df2-64e4-c1a9c9f26d26"
+								type: "tm_output_node"
+								position: {
+									__uuid: "66e6fc32-9694-edae-9f62-2220b16f9d4f"
+									x: -1008.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "e46a6eea-e117-e584-d592-a91cff4d06a1"
+								type: "tm_input_node"
+								position: {
+									__uuid: "e4c1fef4-9adc-741c-7b13-6ba1163d2f59"
+									x: -2083.33447265625
+									y: -136.70779418945313
+								}
+							}
+						]
+						connections: [
+							{
+								__uuid: "e7bbaffc-204b-2e57-69ea-6b7677182d66"
+								from_node: "98f4abb8-1079-df05-436b-bdd71e390bf0"
+								to_node: "4adb2dd2-21f7-de87-e2b6-e2f246f9154e"
+								from_connector_hash: "153bf17b6dcaf9d2"
+								to_connector_hash: "cca15fe326a27a01"
+							}
+							{
+								__uuid: "4b2a9f66-80f0-a7f6-6189-09c308740fb7"
+								from_node: "4adb2dd2-21f7-de87-e2b6-e2f246f9154e"
+								to_node: "1da67b3d-e542-54b3-11f6-5588b7064675"
+								from_connector_hash: "7c8a017db1fb3f1b"
+								to_connector_hash: "8295151af8224269"
+							}
+							{
+								__uuid: "2e052b61-91b5-0c49-77df-2ad17537db15"
+								from_node: "4adb2dd2-21f7-de87-e2b6-e2f246f9154e"
+								to_node: "35464e6f-ef90-7fc2-0680-d541238b9fb0"
+								from_connector_hash: "64be65553e50d117"
+								to_connector_hash: "071717d2d36b6b11"
+							}
+							{
+								__uuid: "61025bcc-82e4-bed6-3748-d9ca14e5b1cc"
+								from_node: "35464e6f-ef90-7fc2-0680-d541238b9fb0"
+								to_node: "1da67b3d-e542-54b3-11f6-5588b7064675"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "9a5db2cd2c1fd6ce"
+							}
+							{
+								__uuid: "3fafab60-c314-4332-5f72-014873bb28b3"
+								from_node: "1da67b3d-e542-54b3-11f6-5588b7064675"
+								to_node: "83973741-ba20-9df2-64e4-c1a9c9f26d26"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "8c0a98ad306ef571"
+							}
+							{
+								__uuid: "a492a515-7fd9-0274-5fdc-6e0e12f4271c"
+								from_node: "e46a6eea-e117-e584-d592-a91cff4d06a1"
+								to_node: "98f4abb8-1079-df05-436b-bdd71e390bf0"
+								from_connector_hash: "263ab8976307c233"
+								to_connector_hash: "6bb47b51ae4a21ff"
+							}
+						]
+						interface: {
+							__uuid: "51c22219-474c-e8be-570b-03fab4720cc1"
+							inputs: [
+								{
+									__uuid: "78d3f889-4a84-912a-d9bc-830dddefc897"
+									name: "Settings"
+									id: "input__graph_17713387847438477800__2"
+									type_hash: "9439713bf7051587"
+									value: {
+										__type: "shader_input_uv_node_settings"
+										__uuid: "292dc1f1-1ebb-ba2f-aa41-eb48677adf3c"
+									}
+									order: 1
+								}
+							]
+							outputs: [
+								{
+									__uuid: "bd45a3f1-715d-1673-9b06-a65496fc39e0"
+									name: "Float2"
+									id: "output__graph_17713387847438477800__1"
+									type_hash: "67b75db8ff10e79d"
+									order: 1
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+		{
+			__uuid: "5527b0a6-d463-548e-23af-a93475adbf1a"
+			type: "tm_subgraph_node"
+			label: "UV"
+			position: {
+				__uuid: "f7ff8736-6d0d-3533-e613-d42b3393e3db"
+				x: -862.341064453125
+				y: 1158.9267578125
+			}
+			settings: {
+				__type: "tm_subgraph_node_settings"
+				__uuid: "41895dd4-e439-9955-dca3-574331d80c53"
+				subgraph: {
+					__type: "tm_creation_graph"
+					__uuid: "845c49e6-ad2d-81f6-17ec-3c82b9fbdc20"
+					graph: {
+						__uuid: "2a1c67a9-81f9-8940-e867-f36abd7729c8"
+						nodes: [
+							{
+								__uuid: "e8a72724-7173-4b9a-54b6-23fd9b7e27b4"
+								type: "shader_input_uv"
+								position: {
+									__uuid: "5f63d769-d827-ef29-92e4-ad90a835084a"
+									x: -1850.103271484375
+									y: -122.14045715332031
+								}
+							}
+							{
+								__uuid: "eb2a41cc-e1cb-42f4-63ea-0f04211302d9"
+								type: "shader_deconstruct_float2"
+								position: {
+									__uuid: "f89a414c-927c-7fba-948f-392158f930f0"
+									x: -1657.411865234375
+									y: -122.49250793457031
+								}
+							}
+							{
+								__uuid: "7d5b42e0-84b3-2452-6db5-cf606eab6ae3"
+								type: "shader_construct_float2"
+								position: {
+									__uuid: "1cc6132f-5b65-04e7-d144-50c30f2ed8ca"
+									x: -1258.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "7a5c3a79-d7a4-4139-7183-87f471b83134"
+								type: "shader_inv"
+								position: {
+									__uuid: "3e9a1176-8316-d85c-f36e-01a840ce1741"
+									x: -1446.3367919921875
+									y: -92.244743347167969
+								}
+							}
+							{
+								__uuid: "813399fe-ba0b-2e17-6bb6-b2f0149296c9"
+								type: "tm_output_node"
+								position: {
+									__uuid: "d3940157-f089-9635-fe02-b820bd5ba629"
+									x: -1008.9326171875
+									y: -122.62086486816406
+								}
+							}
+							{
+								__uuid: "310a5b3b-f68f-6fc5-77e8-ec2a456e720a"
+								type: "tm_input_node"
+								position: {
+									__uuid: "4a2e5ac6-e6ce-d022-4b3c-9f322d4d1ea9"
+									x: -2083.33447265625
+									y: -136.70779418945313
+								}
+							}
+						]
+						connections: [
+							{
+								__uuid: "45e28890-51a4-7dc2-e237-b25ae2912d4e"
+								from_node: "e8a72724-7173-4b9a-54b6-23fd9b7e27b4"
+								to_node: "eb2a41cc-e1cb-42f4-63ea-0f04211302d9"
+								from_connector_hash: "153bf17b6dcaf9d2"
+								to_connector_hash: "cca15fe326a27a01"
+							}
+							{
+								__uuid: "daf11eec-f32e-cc9a-b753-31d71fbcad12"
+								from_node: "eb2a41cc-e1cb-42f4-63ea-0f04211302d9"
+								to_node: "7d5b42e0-84b3-2452-6db5-cf606eab6ae3"
+								from_connector_hash: "7c8a017db1fb3f1b"
+								to_connector_hash: "8295151af8224269"
+							}
+							{
+								__uuid: "f5432afe-dc5c-eba2-105a-f9fa3ab4db5e"
+								from_node: "eb2a41cc-e1cb-42f4-63ea-0f04211302d9"
+								to_node: "7a5c3a79-d7a4-4139-7183-87f471b83134"
+								from_connector_hash: "64be65553e50d117"
+								to_connector_hash: "071717d2d36b6b11"
+							}
+							{
+								__uuid: "abc47fe5-9d8e-e626-a2cf-4d57646de4e5"
+								from_node: "7a5c3a79-d7a4-4139-7183-87f471b83134"
+								to_node: "7d5b42e0-84b3-2452-6db5-cf606eab6ae3"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "9a5db2cd2c1fd6ce"
+							}
+							{
+								__uuid: "55c65a59-df2d-76e8-79c7-7a1e2853233f"
+								from_node: "7d5b42e0-84b3-2452-6db5-cf606eab6ae3"
+								to_node: "813399fe-ba0b-2e17-6bb6-b2f0149296c9"
+								from_connector_hash: "1609e8f8d8051ecb"
+								to_connector_hash: "8c0a98ad306ef571"
+							}
+							{
+								__uuid: "2cd47126-2066-0bd8-df31-9bee054c86c8"
+								from_node: "310a5b3b-f68f-6fc5-77e8-ec2a456e720a"
+								to_node: "e8a72724-7173-4b9a-54b6-23fd9b7e27b4"
+								from_connector_hash: "263ab8976307c233"
+								to_connector_hash: "6bb47b51ae4a21ff"
+							}
+						]
+						interface: {
+							__uuid: "1a1c3418-26a0-fe4f-d6fb-0f313061c5f4"
+							inputs: [
+								{
+									__uuid: "4e34aab6-ec74-1031-eadf-23e9838b5046"
+									name: "Settings"
+									id: "input__graph_17713387847438477800__2"
+									type_hash: "9439713bf7051587"
+									value: {
+										__type: "shader_input_uv_node_settings"
+										__uuid: "678dcf80-fd51-41c6-8fbc-efa99e2c5bbf"
+									}
+									order: 1
+								}
+							]
+							outputs: [
+								{
+									__uuid: "2cf3dc82-f034-d262-b0bd-15c4e52a0329"
+									name: "Float2"
+									id: "output__graph_17713387847438477800__1"
+									type_hash: "67b75db8ff10e79d"
+									order: 1
+								}
+							]
+						}
+					}
+				}
+			}
+		}
+		{
+			__uuid: "f1596b0a-d2e0-b087-edf3-a53df38eb506"
+			type: "tm_shader_system_shader_metadata_t"
+			position: {
+				__uuid: "2b4c1d1f-0d64-fd17-7405-089b5aae1d84"
+				x: -431.15042114257813
+				y: -596.96783447265625
+			}
+		}
+		{
+			__uuid: "194ce25d-d4fe-c1c4-626d-e0caff748111"
+			type: "tm_output_node"
+			position: {
+				__uuid: "fe6a61b7-fa30-4f86-e665-4bee1c810ae4"
+				x: 782.8800048828125
+				y: 136.70791625976563
+			}
+		}
+	]
+	connections: [
+		{
+			__uuid: "7b953eb7-0d4b-e4f4-0541-a1d6b5a0b459"
+			from_node: "9e972f11-391a-1ade-37f6-c04aab6c45a6"
+			to_node: "bf4b94e7-8598-f7e5-ae7c-416969b74c4f"
+			from_connector_hash: "920b430f38928dc9"
+			to_connector_hash: "071717d2d36b6b11"
+		}
+		{
+			__uuid: "7fd24298-8a46-a505-41c7-eddc2736b6a7"
+			from_node: "ecbdc68f-8e28-127f-c27f-ea4e3b5980ea"
+			to_node: "bf4b94e7-8598-f7e5-ae7c-416969b74c4f"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "ea8bfc7d922a2a37"
+		}
+		{
+			__uuid: "928a7909-4141-88d2-ce4b-0fef1e94869b"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "e803a7c2-a84d-f9da-2827-c794e0ccdb66"
+			from_connector_hash: "690d58b0ed88b00f"
+			to_connector_hash: "0bfe464427987240"
+		}
+		{
+			__uuid: "d6c11ebd-d590-093b-7d9d-30f18f956c84"
+			from_node: "c7e40b4d-ab6e-718b-406b-5f3611a1bcdc"
+			to_node: "9ab715ad-bf20-7b0e-3241-8928de07edfb"
+			from_connector_hash: "af672c815441ac16"
+			to_connector_hash: "071717d2d36b6b11"
+		}
+		{
+			__uuid: "99b36716-785d-bd53-e9d6-559fa4176cf0"
+			from_node: "bf4b94e7-8598-f7e5-ae7c-416969b74c4f"
+			to_node: "9ab715ad-bf20-7b0e-3241-8928de07edfb"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "ea8bfc7d922a2a37"
+		}
+		{
+			__uuid: "5ed1ebae-aec3-f046-69fb-34e219127867"
+			from_node: "e803a7c2-a84d-f9da-2827-c794e0ccdb66"
+			to_node: "717ce7e8-2908-af52-3663-fe9098507035"
+			from_connector_hash: "885b862ded778194"
+			to_connector_hash: "885b862ded778194"
+		}
+		{
+			__uuid: "6b748b21-b045-26e4-67cc-a939f7498f90"
+			from_node: "717ce7e8-2908-af52-3663-fe9098507035"
+			to_node: "ecbdc68f-8e28-127f-c27f-ea4e3b5980ea"
+			from_connector_hash: "759d549788b7b7e0"
+			to_connector_hash: "1070f86ae935924b"
+		}
+		{
+			__uuid: "9dd275a6-c294-dab6-f467-ea17bd0b2872"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "9e972f11-391a-1ade-37f6-c04aab6c45a6"
+			from_connector_hash: "e09f3469c14d5ae6"
+			to_connector_hash: "2bbcabe5074ade9e"
+		}
+		{
+			__uuid: "bd247a6f-1e76-3da2-a0f5-cc405cf2fdac"
+			from_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			to_node: "b3862dcb-459c-cc71-9c82-3539f33fa41e"
+			from_connector_hash: "2be49fca20727525"
+			to_connector_hash: "2be49fca20727525"
+		}
+		{
+			__uuid: "0d0eb46f-139c-6547-b9a5-db6c3cdd38ee"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "62dfe39a-26ff-513a-cb2c-3471f10caac3"
+			from_connector_hash: "1c6edf85aed5668e"
+			to_connector_hash: "0bfe464427987240"
+		}
+		{
+			__uuid: "85f35de2-a231-8424-3a6b-a13bfbc3ec3f"
+			from_node: "b25e61b7-4373-0a68-3c53-fb51339a3243"
+			to_node: "ecbdc68f-8e28-127f-c27f-ea4e3b5980ea"
+			from_connector_hash: "d8165749934ff1f1"
+			to_connector_hash: "fecb1a19f2539ea2"
+		}
+		{
+			__uuid: "95f40c9a-98d8-5b8e-91d4-a31a58d73c3c"
+			from_node: "9ab715ad-bf20-7b0e-3241-8928de07edfb"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "cb577b8f84e499e4"
+		}
+		{
+			__uuid: "deb18149-236f-d18d-ce02-fb136d69945e"
+			from_node: "acf0be51-e3c1-659c-3c48-0fbde98eb174"
+			to_node: "2194930e-894c-1cbd-075d-e20ba3b6d944"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "91c7112b325a736b"
+		}
+		{
+			__uuid: "db400da6-fb7f-f57c-a2fc-951e500160cc"
+			from_node: "d02d2911-2e6a-c813-3f5c-9480e6a11836"
+			to_node: "d3da3e1f-bb08-82dd-6f68-ab3aa213c3b6"
+			from_connector_hash: "759d549788b7b7e0"
+			to_connector_hash: "1070f86ae935924b"
+		}
+		{
+			__uuid: "09e93aa3-3f7b-8a52-c945-a6e8ac33fc33"
+			from_node: "02b977ae-0220-fae9-db02-91caa0a422eb"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "e743df8d05f8a2e7"
+			to_connector_hash: "c985395a71fa2538"
+		}
+		{
+			__uuid: "f53451b1-2073-21ac-a06f-ffd04948dab2"
+			from_node: "2ec60ebf-3f01-f680-173e-a45b9786b2e1"
+			to_node: "b857912c-88a4-0eed-2f5f-397418f2812d"
+			from_connector_hash: "885b862ded778194"
+			to_connector_hash: "885b862ded778194"
+		}
+		{
+			__uuid: "e366dda9-7838-ab2f-3b22-dc8cc5ae673f"
+			from_node: "b857912c-88a4-0eed-2f5f-397418f2812d"
+			to_node: "acf0be51-e3c1-659c-3c48-0fbde98eb174"
+			from_connector_hash: "759d549788b7b7e0"
+			to_connector_hash: "1070f86ae935924b"
+		}
+		{
+			__uuid: "76eb0dc8-9d4f-a603-9d77-cc1fcffde491"
+			from_node: "dfd13c2e-32d5-9b60-4820-e7f454824fa7"
+			to_node: "ecbdc68f-8e28-127f-c27f-ea4e3b5980ea"
+			from_connector_hash: "8c0a98ad306ef571"
+			to_connector_hash: "153bf17b6dcaf9d2"
+		}
+		{
+			__uuid: "10461f60-07ad-d1f6-56ba-5ba6c0e12b47"
+			from_node: "b25e61b7-4373-0a68-3c53-fb51339a3243"
+			to_node: "acf0be51-e3c1-659c-3c48-0fbde98eb174"
+			from_connector_hash: "d8165749934ff1f1"
+			to_connector_hash: "fecb1a19f2539ea2"
+		}
+		{
+			__uuid: "01c35195-27cc-22d1-6ea7-5e3736a8c4c7"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "2ec60ebf-3f01-f680-173e-a45b9786b2e1"
+			from_connector_hash: "ef6aeb49e7e2a86f"
+			to_connector_hash: "0bfe464427987240"
+		}
+		{
+			__uuid: "83a65ba7-5bc6-7e95-f490-64d4f6bbd189"
+			from_node: "62dfe39a-26ff-513a-cb2c-3471f10caac3"
+			to_node: "82058f2e-873e-e79a-2377-3e49e9cd6e91"
+			from_connector_hash: "885b862ded778194"
+			to_connector_hash: "885b862ded778194"
+		}
+		{
+			__uuid: "a7a4876a-4f6f-6cf2-8050-2ecddf2685b4"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "7b812126-164c-f99a-e79a-ddfd180c8d64"
+			from_connector_hash: "8a4783fea50d45eb"
+			to_connector_hash: "0bfe464427987240"
+		}
+		{
+			__uuid: "25772df9-ec39-d759-3c88-a4f38515371f"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "51c8e187-60a6-d886-be47-faa2a13fc4c8"
+			from_connector_hash: "e369aae982d35f14"
+			to_connector_hash: "263ab8976307c233"
+		}
+		{
+			__uuid: "0220716c-9614-494c-7d9f-740509169b47"
+			from_node: "51c8e187-60a6-d886-be47-faa2a13fc4c8"
+			to_node: "76843ee4-0ba7-d32e-cbe0-25f245fc26a4"
+			from_connector_hash: "8c0a98ad306ef571"
+			to_connector_hash: "153bf17b6dcaf9d2"
+		}
+		{
+			__uuid: "a22439fc-be64-b314-f00d-4fe92544ca8c"
+			from_node: "fa6ed4c2-da96-25bc-d5b4-ee736f4dee76"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "7c8a017db1fb3f1b"
+			to_connector_hash: "7c21d8b14c5c51d1"
+		}
+		{
+			__uuid: "5a3943e0-92e8-9f2f-b7f5-2dcdc5d9ab85"
+			from_node: "76843ee4-0ba7-d32e-cbe0-25f245fc26a4"
+			to_node: "fa6ed4c2-da96-25bc-d5b4-ee736f4dee76"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "e782557dca5659d0"
+		}
+		{
+			__uuid: "33263acc-6e5a-122a-9a7b-86e2854cc620"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "75f2f2bd-d5fc-de5f-eebe-6d3a6e420b0e"
+			from_connector_hash: "8a4783fea50d45eb"
+			to_connector_hash: "436613d7e05370e1"
+		}
+		{
+			__uuid: "447f57b0-6739-1886-a79f-3630acf5d439"
+			from_node: "a5ba0f64-f1e0-837b-2f52-80d803bf075f"
+			to_node: "119b3280-1bee-71b3-8a17-3f7f67bf4cbc"
+			from_connector_hash: "920b430f38928dc9"
+			to_connector_hash: "ea8bfc7d922a2a37"
+		}
+		{
+			__uuid: "7f2a115b-db60-5f41-d2bd-92e22d6f08aa"
+			from_node: "ec3491cc-4668-de7d-5662-c6c6fcc2c6f9"
+			to_node: "17c6ba64-4547-7070-d6ce-90e85f9636fd"
+			from_connector_hash: "920b430f38928dc9"
+			to_connector_hash: "ea8bfc7d922a2a37"
+		}
+		{
+			__uuid: "42e106ac-e507-5eb1-bd5c-0c87c2b10ca0"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "a5ba0f64-f1e0-837b-2f52-80d803bf075f"
+			from_connector_hash: "f1aeed47becd32a4"
+			to_connector_hash: "2bbcabe5074ade9e"
+		}
+		{
+			__uuid: "a85aacb7-1a26-8f58-83c7-51efb5101ad6"
+			from_node: "7b812126-164c-f99a-e79a-ddfd180c8d64"
+			to_node: "d02d2911-2e6a-c813-3f5c-9480e6a11836"
+			from_connector_hash: "885b862ded778194"
+			to_connector_hash: "885b862ded778194"
+		}
+		{
+			__uuid: "dabebead-8437-4d6c-94f4-47d265546e5e"
+			from_node: "119b3280-1bee-71b3-8a17-3f7f67bf4cbc"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "ea2298b545b7e617"
+		}
+		{
+			__uuid: "02c5f55f-d87e-8daa-586b-276da128767d"
+			from_node: "dceff28e-2093-c34a-9e64-427467cae916"
+			to_node: "32737d64-f843-f037-0d57-a7d199953511"
+			from_connector_hash: "885b862ded778194"
+			to_connector_hash: "885b862ded778194"
+		}
+		{
+			__uuid: "88f20058-b5d4-dabe-e6ad-71e202429c4c"
+			from_node: "32737d64-f843-f037-0d57-a7d199953511"
+			to_node: "70bd3b6e-f0fa-5a1b-b9ef-ec75219d1544"
+			from_connector_hash: "759d549788b7b7e0"
+			to_connector_hash: "1070f86ae935924b"
+		}
+		{
+			__uuid: "02d6f3c5-7cca-62aa-5dd2-8d663d5e542f"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "dceff28e-2093-c34a-9e64-427467cae916"
+			from_connector_hash: "adc9dd6ab0516f28"
+			to_connector_hash: "0bfe464427987240"
+		}
+		{
+			__uuid: "0ea9d18e-1783-b882-38c9-ef146e4d4cde"
+			from_node: "70bd3b6e-f0fa-5a1b-b9ef-ec75219d1544"
+			to_node: "f69ca97d-4fd2-2113-91e5-85067bf01c48"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "e782557dca5659d0"
+		}
+		{
+			__uuid: "83c5ef5d-d745-3a46-8322-887b578bb757"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "55c0f716-c000-25eb-cb38-c93337f4e525"
+			from_connector_hash: "8a4783fea50d45eb"
+			to_connector_hash: "436613d7e05370e1"
+		}
+		{
+			__uuid: "e1efb7be-77fe-a023-4249-844338ca5230"
+			from_node: "55c0f716-c000-25eb-cb38-c93337f4e525"
+			to_node: "17c6ba64-4547-7070-d6ce-90e85f9636fd"
+			from_connector_hash: "e743df8d05f8a2e7"
+			to_connector_hash: "071717d2d36b6b11"
+		}
+		{
+			__uuid: "5b2bb4f4-f09a-c76e-629c-757c5bcaa08e"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "ec3491cc-4668-de7d-5662-c6c6fcc2c6f9"
+			from_connector_hash: "266b542096ca48fd"
+			to_connector_hash: "2bbcabe5074ade9e"
+		}
+		{
+			__uuid: "5bb9cfbe-bda9-ca4f-a2ac-f8bbe6688f8d"
+			from_node: "d3da3e1f-bb08-82dd-6f68-ab3aa213c3b6"
+			to_node: "e4d0008c-f814-ab12-f044-9ad330606a04"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "f7aa6468b9e7a6ae"
+		}
+		{
+			__uuid: "e82db33b-55f7-277f-f717-1566a1e216ea"
+			from_node: "75f2f2bd-d5fc-de5f-eebe-6d3a6e420b0e"
+			to_node: "02b977ae-0220-fae9-db02-91caa0a422eb"
+			from_connector_hash: "e743df8d05f8a2e7"
+			to_connector_hash: "0907afedee9d656a"
+		}
+		{
+			__uuid: "d4d96fd2-9e99-4f38-d722-b052565ffdf3"
+			from_node: "b25e61b7-4373-0a68-3c53-fb51339a3243"
+			to_node: "76843ee4-0ba7-d32e-cbe0-25f245fc26a4"
+			from_connector_hash: "d8165749934ff1f1"
+			to_connector_hash: "fecb1a19f2539ea2"
+		}
+		{
+			__uuid: "f89ee7a6-7c46-c963-22f9-bd670e9163a7"
+			from_node: "e4d0008c-f814-ab12-f044-9ad330606a04"
+			to_node: "55c0f716-c000-25eb-cb38-c93337f4e525"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "608964bb7c6b7156"
+		}
+		{
+			__uuid: "353cfcae-ade6-3e69-9d04-2f6cd2bfb8a9"
+			from_node: "17c6ba64-4547-7070-d6ce-90e85f9636fd"
+			to_node: "02b977ae-0220-fae9-db02-91caa0a422eb"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "608964bb7c6b7156"
+		}
+		{
+			__uuid: "f02a9700-a587-4004-40a0-3d09f26875bb"
+			from_node: "2194930e-894c-1cbd-075d-e20ba3b6d944"
+			to_node: "f0736c41-b1a7-ae00-fe4e-17d9f9bb6efd"
+			from_connector_hash: "a59fc273c1b5cad1"
+			to_connector_hash: "608964bb7c6b7156"
+		}
+		{
+			__uuid: "635e3233-7fbb-50c7-44b7-b0503e61adbc"
+			from_node: "bd859899-90ba-19f1-665e-5416b5ff277e"
+			to_node: "f0736c41-b1a7-ae00-fe4e-17d9f9bb6efd"
+			from_connector_hash: "caed6cd644ec6ba7"
+			to_connector_hash: "0907afedee9d656a"
+		}
+		{
+			__uuid: "4f8cf3ef-2834-2755-9fcf-779aa56feb3c"
+			from_node: "f0736c41-b1a7-ae00-fe4e-17d9f9bb6efd"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "e743df8d05f8a2e7"
+			to_connector_hash: "e6e2aa63a9c91a79"
+		}
+		{
+			__uuid: "7f98347c-8281-5631-4d0e-e4b44446e362"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "f0736c41-b1a7-ae00-fe4e-17d9f9bb6efd"
+			from_connector_hash: "ef6aeb49e7e2a86f"
+			to_connector_hash: "436613d7e05370e1"
+		}
+		{
+			__uuid: "e4a76bdf-41be-72d2-634c-9afd82daae8b"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "02b977ae-0220-fae9-db02-91caa0a422eb"
+			from_connector_hash: "266b542096ca48fd"
+			to_connector_hash: "436613d7e05370e1"
+		}
+		{
+			__uuid: "3efcfcda-a494-411b-0107-b955b6c06242"
+			from_node: "e4d0008c-f814-ab12-f044-9ad330606a04"
+			to_node: "75f2f2bd-d5fc-de5f-eebe-6d3a6e420b0e"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "608964bb7c6b7156"
+		}
+		{
+			__uuid: "2e3a270b-cd30-db92-b8ca-43c6ba01b445"
+			from_node: "59fa4648-bf3e-a20d-cf84-6cf78ca7eee7"
+			to_node: "55c0f716-c000-25eb-cb38-c93337f4e525"
+			from_connector_hash: "920b430f38928dc9"
+			to_connector_hash: "0907afedee9d656a"
+		}
+		{
+			__uuid: "070b55db-8b84-60a8-19a1-f0d86b21e255"
+			from_node: "f69ca97d-4fd2-2113-91e5-85067bf01c48"
+			to_node: "119b3280-1bee-71b3-8a17-3f7f67bf4cbc"
+			from_connector_hash: "7c8a017db1fb3f1b"
+			to_connector_hash: "071717d2d36b6b11"
+		}
+		{
+			__uuid: "baeb1550-3c29-1626-714b-d97e53d8619f"
+			from_node: "b25e61b7-4373-0a68-3c53-fb51339a3243"
+			to_node: "70bd3b6e-f0fa-5a1b-b9ef-ec75219d1544"
+			from_connector_hash: "d8165749934ff1f1"
+			to_connector_hash: "fecb1a19f2539ea2"
+		}
+		{
+			__uuid: "f15c927a-ada6-b11c-0796-09e7e87b02cb"
+			from_node: "56f8c530-6d45-98c9-a55a-4203f1624598"
+			to_node: "eeeef91f-1e01-53d9-95ec-e065b589951e"
+			from_connector_hash: "885b862ded778194"
+			to_connector_hash: "885b862ded778194"
+		}
+		{
+			__uuid: "37e04b3e-975a-9f42-ec9c-414391fbc662"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "56f8c530-6d45-98c9-a55a-4203f1624598"
+			from_connector_hash: "dc3a1fa20ffee827"
+			to_connector_hash: "0bfe464427987240"
+		}
+		{
+			__uuid: "fa533a8f-47ec-e2ce-1b84-a55941585e46"
+			from_node: "eeeef91f-1e01-53d9-95ec-e065b589951e"
+			to_node: "ce59a73c-3689-36a6-2f05-dacd499f7f57"
+			from_connector_hash: "759d549788b7b7e0"
+			to_connector_hash: "1070f86ae935924b"
+		}
+		{
+			__uuid: "9a14772e-bc1e-cdd2-3bef-15d0ec914251"
+			from_node: "b25e61b7-4373-0a68-3c53-fb51339a3243"
+			to_node: "ce59a73c-3689-36a6-2f05-dacd499f7f57"
+			from_connector_hash: "d8165749934ff1f1"
+			to_connector_hash: "fecb1a19f2539ea2"
+		}
+		{
+			__uuid: "f74bfca3-72ef-48b7-6f70-632f03734fb8"
+			from_node: "82058f2e-873e-e79a-2377-3e49e9cd6e91"
+			to_node: "76843ee4-0ba7-d32e-cbe0-25f245fc26a4"
+			from_connector_hash: "759d549788b7b7e0"
+			to_connector_hash: "1070f86ae935924b"
+		}
+		{
+			__uuid: "385a0b3a-48ef-d06c-babb-8b6a2822f33b"
+			from_node: "ce59a73c-3689-36a6-2f05-dacd499f7f57"
+			to_node: "94d01d6f-27f4-b768-4ad1-f3a04933d744"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "e782557dca5659d0"
+		}
+		{
+			__uuid: "f198d137-553d-4b06-f059-46f0c66f2c4e"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "6414631c-93c9-642f-311e-ac54fca2d9eb"
+			from_connector_hash: "beb26875c6404336"
+			to_connector_hash: "2bbcabe5074ade9e"
+		}
+		{
+			__uuid: "7af0bff8-7e38-7cc6-de8c-620300147ba5"
+			from_node: "94d01d6f-27f4-b768-4ad1-f3a04933d744"
+			to_node: "4437b301-b08b-1bfe-e0d9-2db5da3043d0"
+			from_connector_hash: "7c8a017db1fb3f1b"
+			to_connector_hash: "071717d2d36b6b11"
+		}
+		{
+			__uuid: "ddce92dd-52c7-502e-cca2-b05271e7bffb"
+			from_node: "6414631c-93c9-642f-311e-ac54fca2d9eb"
+			to_node: "4437b301-b08b-1bfe-e0d9-2db5da3043d0"
+			from_connector_hash: "920b430f38928dc9"
+			to_connector_hash: "ea8bfc7d922a2a37"
+		}
+		{
+			__uuid: "2cb9a1ad-1297-de35-8373-75102b6f83f0"
+			from_node: "4437b301-b08b-1bfe-e0d9-2db5da3043d0"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "1609e8f8d8051ecb"
+			to_connector_hash: "7da4d360d4218a66"
+		}
+		{
+			__uuid: "100191bb-8d7f-6c7c-a757-83d9740fd2c1"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "dfd13c2e-32d5-9b60-4820-e7f454824fa7"
+			from_connector_hash: "de667fc40aa861cc"
+			to_connector_hash: "263ab8976307c233"
+		}
+		{
+			__uuid: "e95f812d-d84a-eabd-d60d-292f8f7f7063"
+			from_node: "9c2ab413-2a83-b0c0-f230-95dd94b7b69f"
+			to_node: "acf0be51-e3c1-659c-3c48-0fbde98eb174"
+			from_connector_hash: "8c0a98ad306ef571"
+			to_connector_hash: "153bf17b6dcaf9d2"
+		}
+		{
+			__uuid: "f8bf07a6-386f-b086-6e33-4e24f88bc0b5"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "9c2ab413-2a83-b0c0-f230-95dd94b7b69f"
+			from_connector_hash: "d1d0f7b8cb3a2a8d"
+			to_connector_hash: "263ab8976307c233"
+		}
+		{
+			__uuid: "3850fd0f-3f2b-eeb3-09a5-d401f7ae494e"
+			from_node: "07995d03-3134-18b1-8575-36f83788b49f"
+			to_node: "70bd3b6e-f0fa-5a1b-b9ef-ec75219d1544"
+			from_connector_hash: "8c0a98ad306ef571"
+			to_connector_hash: "153bf17b6dcaf9d2"
+		}
+		{
+			__uuid: "f6511f11-bf9b-e28a-dbd2-3c2c2c28a52d"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "07995d03-3134-18b1-8575-36f83788b49f"
+			from_connector_hash: "b76e23c87a46871f"
+			to_connector_hash: "263ab8976307c233"
+		}
+		{
+			__uuid: "0e142717-9315-3597-53f6-d51c07b94a9e"
+			from_node: "a4b82250-d6a1-8319-910f-8c046300ae99"
+			to_node: "d3da3e1f-bb08-82dd-6f68-ab3aa213c3b6"
+			from_connector_hash: "8c0a98ad306ef571"
+			to_connector_hash: "153bf17b6dcaf9d2"
+		}
+		{
+			__uuid: "eecc3374-0da9-58f3-df94-447ca88ed5dc"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "a4b82250-d6a1-8319-910f-8c046300ae99"
+			from_connector_hash: "5b80ecea6918b94e"
+			to_connector_hash: "263ab8976307c233"
+		}
+		{
+			__uuid: "562043cd-5868-cdd3-839d-d3760de94f8c"
+			from_node: "5527b0a6-d463-548e-23af-a93475adbf1a"
+			to_node: "ce59a73c-3689-36a6-2f05-dacd499f7f57"
+			from_connector_hash: "8c0a98ad306ef571"
+			to_connector_hash: "153bf17b6dcaf9d2"
+		}
+		{
+			__uuid: "5ba28dae-c017-3d62-80cd-bb6760b47da7"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "5527b0a6-d463-548e-23af-a93475adbf1a"
+			from_connector_hash: "70ca777747b341af"
+			to_connector_hash: "263ab8976307c233"
+		}
+		{
+			__uuid: "e9402da3-6d70-9c27-0e32-c5e93949c503"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "a5455e699b1b4733"
+			to_connector_hash: "a5455e699b1b4733"
+		}
+		{
+			__uuid: "5483f567-b58c-c13e-04ed-a88672284157"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			from_connector_hash: "79f32570fc190c3b"
+			to_connector_hash: "6bb47b51ae4a21ff"
+		}
+		{
+			__uuid: "195a4ad7-929b-c4bf-e44a-4eee7025de8a"
+			from_node: "f1596b0a-d2e0-b087-edf3-a53df38eb506"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			from_connector_hash: "a5455e699b1b4733"
+			to_connector_hash: "58feac29cdd9c1ee"
+		}
+		{
+			__uuid: "1b030f04-fffe-146c-2aa3-88a43512352e"
+			from_node: "df121270-209e-d058-b96c-5d93ae287061"
+			to_node: "f1596b0a-d2e0-b087-edf3-a53df38eb506"
+			from_connector_hash: "9bc24c6c9c82cb24"
+			to_connector_hash: "6bb47b51ae4a21ff"
+		}
+		{
+			__uuid: "1989db32-0c80-711e-006e-4afc1fb4fdaf"
+			from_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			to_node: "194ce25d-d4fe-c1c4-626d-e0caff748111"
+			from_connector_hash: "2be49fca20727525"
+			to_connector_hash: "d2e7f250cdfff8ad"
+		}
+	]
+	data: [
+		{
+			__uuid: "89ed4b6f-5381-3c48-4f20-765e72daba9c"
+			to_node: "ecbdc68f-8e28-127f-c27f-ea4e3b5980ea"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "shader_sample_2d_node_settings"
+				__uuid: "ebcd0cf8-17ed-b6c7-9c00-99085620f6a7"
+			}
+		}
+		{
+			__uuid: "71d85f1c-f52b-2919-22ed-ea88feffc6a0"
+			to_node: "717ce7e8-2908-af52-3663-fe9098507035"
+			to_connector_hash: "214c4c33f790bf4c"
+			data: {
+				__type: "tm_creation_graph_data_type"
+				__uuid: "0dab3c29-af22-6a30-4b36-02a5fce524e7"
+				data_type: "cfe7145deeba5bfd"
+			}
+		}
+		{
+			__uuid: "9638f19a-146e-7b16-d432-671ee3129f29"
+			to_node: "9e972f11-391a-1ade-37f6-c04aab6c45a6"
+			to_connector_hash: "d4c943cba60c270b"
+			data: {
+				__type: "tm_string"
+				__uuid: "256c049a-ffbc-e1b6-86fe-da1eab82516e"
+				string: "BaseColor"
+			}
+		}
+		{
+			__uuid: "266e2474-08be-1a19-4522-373f55587f69"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			to_connector_hash: "7da4d360d4218a66"
+			data: {
+				__type: "tm_float"
+				__uuid: "ce553621-f983-7af1-6558-c96e4b48ed0a"
+			}
+		}
+		{
+			__uuid: "417d1a43-fbcf-2262-1ede-4eb32a73015b"
+			to_node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+			to_connector_hash: "e6e2aa63a9c91a79"
+			data: {
+				__type: "tm_vec3_t"
+				__uuid: "d8ada086-d002-b7e3-457c-738fdb608804"
+			}
+		}
+		{
+			__uuid: "9cd47c5c-f222-9088-88de-cd8988ff95a8"
+			to_node: "acf0be51-e3c1-659c-3c48-0fbde98eb174"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "shader_sample_2d_node_settings"
+				__uuid: "c667fc8d-985f-e3f6-e611-a28f211ebddb"
+				encoding: "f5c97d31c5c8a1e1"
+			}
+		}
+		{
+			__uuid: "9b214f39-080c-4bc1-ea56-2fcdbdcdea41"
+			to_node: "b857912c-88a4-0eed-2f5f-397418f2812d"
+			to_connector_hash: "214c4c33f790bf4c"
+			data: {
+				__type: "tm_creation_graph_data_type"
+				__uuid: "203c45f3-dabb-d02c-8b1e-46f157f3ec57"
+				data_type: "cfe7145deeba5bfd"
+			}
+		}
+		{
+			__uuid: "5215e255-3c49-6597-4597-7d1966732211"
+			to_node: "a5ba0f64-f1e0-837b-2f52-80d803bf075f"
+			to_connector_hash: "d4c943cba60c270b"
+			data: {
+				__type: "tm_string"
+				__uuid: "a8165ef9-5e50-6779-f57e-2edd98e4c757"
+				string: "Roughness"
+			}
+		}
+		{
+			__uuid: "6018e100-a359-7af7-7c32-21752a3780f7"
+			to_node: "d3da3e1f-bb08-82dd-6f68-ab3aa213c3b6"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "shader_sample_2d_node_settings"
+				__uuid: "9381f1c5-9379-888d-57b7-8f60bf288ddc"
+				encoding: "51528fc212c53dfd"
+			}
+		}
+		{
+			__uuid: "55dbe237-05ff-8c2e-e1dc-17547240894d"
+			to_connector_hash: "071717d2d36b6b11"
+			data: {
+				__type: "tm_shader_system_creation_graph_node_generic_input"
+				__uuid: "7aeeb3ed-2b23-8671-e052-55d5603209c0"
+				value_type_hash: "6d0a4e744c45523b"
+				value: {
+					__type: "tm_float"
+					__uuid: "29449dbd-6479-1bca-a236-43cedf2c140c"
+					float: 1
+				}
+			}
+		}
+		{
+			__uuid: "e9963be4-e94e-2717-c746-b73a351a56ae"
+			to_node: "119b3280-1bee-71b3-8a17-3f7f67bf4cbc"
+			to_connector_hash: "071717d2d36b6b11"
+			data: {
+				__type: "tm_shader_system_creation_graph_node_generic_input"
+				__uuid: "0e39b244-c651-7f6c-a15c-5fc494ba2003"
+				value_type_hash: "6d0a4e744c45523b"
+				value: {
+					__type: "tm_float"
+					__uuid: "fd53645f-d399-0ad2-0a95-15f8b403e79c"
+					float: 1
+				}
+			}
+		}
+		{
+			__uuid: "2fdba7ec-9bc7-0555-a839-065c72febb82"
+			to_node: "70bd3b6e-f0fa-5a1b-b9ef-ec75219d1544"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "shader_sample_2d_node_settings"
+				__uuid: "95100cb5-8941-242e-b8c7-83b330179fda"
+				encoding: "51528fc212c53dfd"
+			}
+		}
+		{
+			__uuid: "e39de01a-da7a-51e3-2d3e-850eed83d281"
+			to_node: "32737d64-f843-f037-0d57-a7d199953511"
+			to_connector_hash: "214c4c33f790bf4c"
+			data: {
+				__type: "tm_creation_graph_data_type"
+				__uuid: "13d12d80-a50c-f44e-f867-bc6fcec1e4c4"
+				data_type: "cfe7145deeba5bfd"
+			}
+		}
+		{
+			__uuid: "087dfa54-131f-48de-c535-5ebbb3a6d6f8"
+			to_node: "d02d2911-2e6a-c813-3f5c-9480e6a11836"
+			to_connector_hash: "214c4c33f790bf4c"
+			data: {
+				__type: "tm_creation_graph_data_type"
+				__uuid: "b2be9bd2-19dc-4ac9-8a0d-32f6c730290d"
+				data_type: "cfe7145deeba5bfd"
+			}
+		}
+		{
+			__uuid: "f9733a9a-d3e6-b786-d304-c6352c684795"
+			to_node: "ec3491cc-4668-de7d-5662-c6c6fcc2c6f9"
+			to_connector_hash: "d4c943cba60c270b"
+			data: {
+				__type: "tm_string"
+				__uuid: "6384d1dd-6ad9-3c0a-e5f4-a6522f01e7b9"
+				string: "Emissive"
+			}
+		}
+		{
+			__uuid: "19c4f415-0ef7-6c1c-ba47-7c94a1b51079"
+			to_node: "59fa4648-bf3e-a20d-cf84-6cf78ca7eee7"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "tm_shader_system_constant_node_settings"
+				__uuid: "b76cdc94-5101-c1ec-7851-3c525715019f"
+				value_type_hash: "8d1487af36b1e3e1"
+				value: {
+					__type: "tm_vec3_t"
+					__uuid: "622bb7f1-26fc-cd0d-907a-b3f18e0deaf5"
+					x: 1
+					y: 1
+					z: 1
+				}
+			}
+		}
+		{
+			__uuid: "dacf5ae5-465a-737d-bc14-d6f69be401b1"
+			to_node: "eeeef91f-1e01-53d9-95ec-e065b589951e"
+			to_connector_hash: "214c4c33f790bf4c"
+			data: {
+				__type: "tm_creation_graph_data_type"
+				__uuid: "9e6d3209-e76d-57e3-ec57-8dc20eb89826"
+				data_type: "cfe7145deeba5bfd"
+			}
+		}
+		{
+			__uuid: "51a48381-e99a-4e0f-6f76-27acd4907e77"
+			to_node: "ce59a73c-3689-36a6-2f05-dacd499f7f57"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "shader_sample_2d_node_settings"
+				__uuid: "ebfd87b6-33b1-3a5d-c2ff-7117763c6418"
+				encoding: "51528fc212c53dfd"
+			}
+		}
+		{
+			__uuid: "c425d237-00a1-ef08-5f81-2452c986624d"
+			to_node: "6414631c-93c9-642f-311e-ac54fca2d9eb"
+			to_connector_hash: "d4c943cba60c270b"
+			data: {
+				__type: "tm_string"
+				__uuid: "761db7ce-f8df-93f6-f366-d6d6bdb130d4"
+				string: "Metallic"
+			}
+		}
+		{
+			__uuid: "b6f7f7ae-ff0c-00d7-785d-f03dfe1f371e"
+			to_node: "82058f2e-873e-e79a-2377-3e49e9cd6e91"
+			to_connector_hash: "214c4c33f790bf4c"
+			data: {
+				__type: "tm_creation_graph_data_type"
+				__uuid: "a178fc3b-26b9-3213-e621-721a11494294"
+				data_type: "cfe7145deeba5bfd"
+			}
+		}
+		{
+			__uuid: "26b4fcb3-b51c-f3df-98fe-c3fd489463f9"
+			to_node: "76843ee4-0ba7-d32e-cbe0-25f245fc26a4"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "shader_sample_2d_node_settings"
+				__uuid: "1beec5ad-16e5-bc03-6c4e-eec01fd057c4"
+				encoding: "51528fc212c53dfd"
+			}
+		}
+		{
+			__uuid: "4f42a396-485e-5a2b-8f20-2a95f3791ef1"
+			to_node: "f1596b0a-d2e0-b087-edf3-a53df38eb506"
+			to_connector_hash: "6bb47b51ae4a21ff"
+			data: {
+				__type: "tm_shader_system_shader_metadata_settings"
+				__uuid: "7a36256e-0927-2d47-371a-f4b8343479b2"
+			}
+		}
+	]
+	comments: [
+		{
+			__uuid: "466e49f2-bbbd-70b6-4f2b-cd655088c7de"
+			text: "Base Color"
+			rect: {
+				__uuid: "af882926-7781-2771-99b6-9908d5d1b71a"
+				x: -1020.0803833007813
+				y: -492.3250732421875
+				w: 1217.7698974609375
+				h: 296.74658203125
+			}
+			font_scale: 2
+			override_color: true
+			tint_color: {
+				__uuid: "6c062255-742c-be06-f29b-4d9a1a6d0b25"
+				r: 0.10224174708127975
+				g: 0.36625269055366516
+				b: 0.097587361931800842
+				a: 0.11764705926179886
+			}
+		}
+		{
+			__uuid: "96a02d8c-dd4a-89e7-ff78-e3ac8eb615da"
+			text: "Normal"
+			rect: {
+				__uuid: "eb685099-0eb6-7801-3aec-17ba4ecd8db0"
+				x: -1023.995849609375
+				y: -135.51051330566406
+				w: 1221.643798828125
+				h: 274.62069702148438
+			}
+			font_scale: 2
+			override_color: true
+			tint_color: {
+				__uuid: "84dd23af-2b4f-3b5d-cf7b-e701809c9ed0"
+				r: 0.020288562402129173
+				g: 0.068478181958198547
+				b: 0.55834048986434937
+				a: 0.11764705926179886
+			}
+		}
+		{
+			__uuid: "3336dc8f-6aae-1904-3c2d-6a3265ceaf56"
+			text: "Roughness"
+			rect: {
+				__uuid: "f06a1540-fea9-8df8-73e6-a306496f610b"
+				x: -1025.49072265625
+				y: 164.17706298828125
+				w: 1231.0927734375
+				h: 354.21871948242188
+			}
+			font_scale: 2
+			override_color: true
+			tint_color: {
+				__uuid: "0b3983b0-fe27-62cb-03f5-537bcb789ca5"
+				r: 0.15292616188526154
+				g: 0.15292616188526154
+				b: 0.15292616188526154
+				a: 0.11764705926179886
+			}
+		}
+		{
+			__uuid: "caa958f4-5551-f43e-ac91-1a7893d3abde"
+			text: "Emissive"
+			rect: {
+				__uuid: "57c59314-3f2a-0e2c-d7db-123607124332"
+				x: -1028.86767578125
+				y: 546.8756103515625
+				w: 1226.2227783203125
+				h: 374.33013916015625
+			}
+			font_scale: 2
+			override_color: true
+			tint_color: {
+				__uuid: "38dc64dc-3a4d-4ac8-c2ac-686375a51359"
+				r: 0.37626221776008606
+				g: 0.057805433869361878
+				b: 0.057805433869361878
+				a: 0.11764705926179886
+			}
+		}
+		{
+			__uuid: "94d4262f-9fa3-9aa3-241b-7cf2b7a902b5"
+			text: "Metallic"
+			rect: {
+				__uuid: "1ca831e2-8f9b-8806-4186-efd6ae432f5a"
+				x: -999.7197265625
+				y: 946.31854248046875
+				w: 1215.8876953125
+				h: 359.69580078125
+			}
+			font_scale: 2
+			tint_color: {
+				__uuid: "db6702fb-7a7f-9b3f-346e-9e4ac385bc91"
+				r: 0.41254270076751709
+				g: 0.33716365694999695
+				b: 0.15292616188526154
+				a: 0.11764705926179886
+			}
+		}
+		{
+			__uuid: "ed83e200-643d-59ba-4d2f-d7c71b54c79c"
+			text: "AO"
+			rect: {
+				__uuid: "5147bd2e-73d2-5f4f-153d-5c30668590b3"
+				x: -991.62939453125
+				y: 1362.191162109375
+				w: 1217.168701171875
+				h: 316.86068725585938
+			}
+			font_scale: 2
+			override_color: true
+			tint_color: {
+				__uuid: "c1ef8e1b-36a8-3c85-4cd2-26c163fa31f2"
+				r: 0.16734787821769714
+				g: 0.41254270076751709
+				b: 0.15292613208293915
+				a: 0.11764705926179886
+			}
+		}
+	]
+	interface: {
+		__uuid: "f1a1f511-728b-abdb-1468-b151ea933a43"
+		inputs: [
+			{
+				__uuid: "29794190-6347-1ba9-4043-4ce753906837"
+				name: "textureBaseColor"
+				display_name: "Base Color Texture"
+				id: "input__graph_5800709011008629593__1"
+				type_hash: "2cf8ac15b913494b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_creation_graph_resource_reference"
+					__uuid: "04b4dfdb-386f-ea26-1870-6d2a9ed4f6e5"
+					node_type_hash: "4546f855f6eb575b"
+				}
+				public: true
+				order: 1
+			}
+			{
+				__uuid: "4a03fe55-d8a7-03ac-6d89-8ffa3508a88b"
+				name: "baseColorTint"
+				display_name: "Base Color Tint"
+				id: "input__graph_5800709011008629593__2"
+				type_hash: "e319561b83260698"
+				value_set_by_user: true
+				value: {
+					__type: "tm_color_aces2065_rgba"
+					__uuid: "f05a3079-491f-1072-a847-e1a248336e97"
+					r: 0.99998718500137329
+					g: 0.99997919797897339
+					b: 0.999977707862854
+				}
+				public: true
+				order: 2
+			}
+			{
+				__uuid: "770e86e4-3f30-3364-bfb3-e999e41ff41e"
+				name: "textureNormal"
+				display_name: "Normal Texture"
+				id: "input__graph_5800709011008629593__3"
+				type_hash: "2cf8ac15b913494b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_creation_graph_resource_reference"
+					__uuid: "1824bfa6-464f-3474-7cd9-14842cb9116e"
+					node_type_hash: "4546f855f6eb575b"
+				}
+				public: true
+				order: 3
+			}
+			{
+				__uuid: "d73b19e1-c522-af2d-c491-6b7af4280940"
+				name: "metallicScale"
+				display_name: "Metallic Scale"
+				id: "input__graph_7477101550653698398__4"
+				type_hash: "6d0a4e744c45523b"
+				value: {
+					__type: "tm_float"
+					__uuid: "cf3273b9-307c-d8af-0d30-510591e86cc1"
+				}
+				public: true
+				order: 4
+			}
+			{
+				__uuid: "eab56dce-b11d-3382-3015-eb7259bf842d"
+				name: "roughnessScale"
+				display_name: "Roughness Scale"
+				id: "input__graph_7477101550653698398__5"
+				type_hash: "6d0a4e744c45523b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_float"
+					__uuid: "75468731-f4e9-2df3-0b26-10cc47b70d20"
+					float: 0.5
+				}
+				public: true
+				order: 5
+			}
+			{
+				__uuid: "c8105061-f8d0-0375-2ed1-63b0fa41c93e"
+				name: "textureRoughness"
+				display_name: "Rougness Texture"
+				id: "input__graph_18285028832673140411__6"
+				type_hash: "2cf8ac15b913494b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_creation_graph_resource_reference"
+					__uuid: "158b23ce-8f65-7821-1b2b-160f7bd09bc9"
+					node_type_hash: "4546f855f6eb575b"
+				}
+				public: true
+				order: 3.5
+			}
+			{
+				__uuid: "12108b6d-bda4-2234-7305-242ec2443fef"
+				name: "textureEmissive"
+				display_name: "Emissive Texutre"
+				id: "input__graph_18285028832673140411__7"
+				type_hash: "2cf8ac15b913494b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_creation_graph_resource_reference"
+					__uuid: "e92eaa26-dfa3-1e65-a424-d5196e81af4b"
+					node_type_hash: "4546f855f6eb575b"
+				}
+				public: true
+				order: 6
+			}
+			{
+				__uuid: "f3322e58-5c24-7cee-f959-7cffae6797ea"
+				name: "emissiveColor"
+				display_name: "Emissive Color"
+				id: "input__graph_18285028832673140411__8"
+				type_hash: "41bbffb01e9d905f"
+				value_set_by_user: true
+				value: {
+					__type: "tm_color_aces2065_rgb"
+					__uuid: "bb001446-3e4e-a9a8-232e-91f5c0bccb39"
+					r: 0
+					g: 0
+					b: 0
+				}
+				public: true
+				order: 7
+			}
+			{
+				__uuid: "d3e716de-5d9a-b082-edda-814ea55dae4a"
+				name: "textureMetallic"
+				display_name: "Metallic Texture"
+				id: "input__graph_18285028832673140411__9"
+				type_hash: "2cf8ac15b913494b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_creation_graph_resource_reference"
+					__uuid: "26137902-8d0e-782e-c906-82c9251d5c0d"
+					node_type_hash: "4546f855f6eb575b"
+				}
+				public: true
+				order: 8
+			}
+			{
+				__uuid: "38ade90f-b907-a458-fab7-682f9d8a3cc8"
+				name: "textureAmbientOcclusion"
+				display_name: "AO Texture"
+				id: "input__graph_18285028832673140411__10"
+				type_hash: "2cf8ac15b913494b"
+				value_set_by_user: true
+				value: {
+					__type: "tm_creation_graph_resource_reference"
+					__uuid: "40b2f9c8-e116-7ff2-3fe4-c617c7e92fc2"
+					node_type_hash: "4546f855f6eb575b"
+				}
+				public: true
+				order: 9
+			}
+			{
+				__uuid: "ac0cda40-c822-e1c4-25cd-f3826575c1a3"
+				name: "uv_textureAmbientOcclusion"
+				display_name: "UV AO Texture"
+				id: "input__graph_18285028832673140411__17"
+				type_hash: "9439713bf7051587"
+				value: {
+					__type: "shader_input_uv_node_settings"
+					__uuid: "bef5949d-fb99-09a0-dbfe-f479058eca95"
+				}
+				order: 16
+			}
+			{
+				__uuid: "c7fd0232-0625-ae39-cfd5-fdcb1580d724"
+				name: "uv_textureBaseColor"
+				display_name: "UV Base Color Texture"
+				id: "input__graph_18285028832673140411__12"
+				type_hash: "9439713bf7051587"
+				value: {
+					__type: "shader_input_uv_node_settings"
+					__uuid: "8b0abdc1-e2ed-cf22-5af8-f44bc08df8c7"
+				}
+				order: 11
+			}
+			{
+				__uuid: "d1caba34-2401-28f7-936f-257213ad35ef"
+				name: "uv_textureNormal"
+				display_name: "UV Normal Texture"
+				id: "input__graph_18285028832673140411__13"
+				type_hash: "9439713bf7051587"
+				value: {
+					__type: "shader_input_uv_node_settings"
+					__uuid: "6c58f63d-7a09-1da3-471a-b2f4237a57bd"
+				}
+				order: 12
+			}
+			{
+				__uuid: "be4850a9-01bb-875b-30f4-6c59ba13e067"
+				name: "uv_textureRoughness"
+				display_name: "UV Rougness Texture"
+				id: "input__graph_18285028832673140411__14"
+				type_hash: "9439713bf7051587"
+				value: {
+					__type: "shader_input_uv_node_settings"
+					__uuid: "fb9682aa-46cd-247d-1bea-7604f313b8d6"
+				}
+				order: 13
+			}
+			{
+				__uuid: "6935c7b7-a288-ff57-8dea-d479b6c60afa"
+				name: "uv_textureEmissive"
+				display_name: "UV Emissive Texutre"
+				id: "input__graph_18285028832673140411__15"
+				type_hash: "9439713bf7051587"
+				value: {
+					__type: "shader_input_uv_node_settings"
+					__uuid: "dc00da9c-47d1-8365-4164-b492188cbdec"
+				}
+				order: 14
+			}
+			{
+				__uuid: "c899f20d-a7ad-2d06-d98b-f1d7c1f5ee68"
+				name: "uv_textureMetallic"
+				display_name: "UV Metallic Texture"
+				id: "input__graph_18285028832673140411__16"
+				type_hash: "9439713bf7051587"
+				value: {
+					__type: "shader_input_uv_node_settings"
+					__uuid: "9859aaf3-3ad0-59ce-8c48-25bb20ae9fea"
+				}
+				order: 15
+			}
+			{
+				__uuid: "9e185d37-96ee-4273-0aff-ecbf987fb69e"
+				name: "metadata"
+				display_name: "Metadata"
+				id: "input__graph_18285028832673140411__20"
+				type_hash: "13715b4700eabb71"
+				value: {
+					__type: "tm_shader_system_shader_metadata_settings"
+					__uuid: "427382aa-ab49-5a80-65a7-bdfd966a2bec"
+				}
+				order: 17
+			}
+		]
+		outputs: [
+			{
+				__uuid: "78bc0e79-14c0-11f3-29c1-4128b02449ba"
+				name: "Shader Instance"
+				id: "output__graph_18285028832673140411__21"
+				type_hash: "6d4b611d6f3e9618"
+				order: 1
+			}
+		]
+		cached_node_result: [
+			{
+				__uuid: "69aafcc9-87d2-0c82-46fb-b8e70907373b"
+				node: "aab01768-cf27-fa0f-3cf4-b653bd1927a9"
+				validity_hash: "f7e2170a715549f3"
+				object: {
+					__type: "tm_shader_system_compiled_result"
+					__uuid: "b983cab2-0cf9-596a-119b-0fefa28e0318"
+					name: "f7e2170a715549f3"
+					buffer: "d200c669-6b75-2004-5250-9175897aaa9e"
+				}
+			}
+		]
+	}
+}
+__asset_uuid: "fac5d114-a732-dea6-75c4-dea1de28b80c"
+__asset_labels: [
+	"672a73adabfebcc2"
+]

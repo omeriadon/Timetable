@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "9da8ab09-668e-d261-7671-4df27ae9c292"
+models: [
+	{
+		__uuid: "cebbdf0d-ace4-5c36-cc80-90431001f04f"
+		name: "StokesSouthDivider"
+		geometry: "18b91441-0a6d-e921-2483-4063dd457215"
+		bounds_min: {
+			__uuid: "593e068d-e674-92b7-bfd3-c5b8365d6dba"
+			x: 23.687200546264649
+			z: -5.6164999008178711
+		}
+		bounds_max: {
+			__uuid: "6eb7d82e-fd07-245d-2b01-63067421a5d1"
+			x: 24.667900085449219
+			y: 0.039999999105930328
+			z: 11.267299652099609
+		}
+	}
+]
+__asset_uuid: "d8311e76-b3e8-d243-6cf0-61fd1b762812"

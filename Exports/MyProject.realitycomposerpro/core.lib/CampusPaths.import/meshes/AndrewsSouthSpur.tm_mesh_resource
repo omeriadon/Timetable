@@ -1,0 +1,21 @@
+__type: "tm_mesh_resource"
+__uuid: "36e7afa7-d571-aa7f-fa9f-d36ef591d2cc"
+models: [
+	{
+		__uuid: "f52cfd89-3980-5fe7-c5ba-45d9bbad8226"
+		name: "AndrewsSouthSpur"
+		geometry: "b89210cb-8e78-b892-675d-504a5b19eae7"
+		bounds_min: {
+			__uuid: "76fedb30-deaf-d64b-023d-1b76db835610"
+			x: -13.20460033416748
+			z: 7.461400032043457
+		}
+		bounds_max: {
+			__uuid: "bbcc3dfc-bc54-7e68-e79c-e005bbb5d516"
+			x: -10.288100242614746
+			y: 0.039999999105930328
+			z: 23.697799682617188
+		}
+	}
+]
+__asset_uuid: "2c1d584b-52b7-189f-ab37-18661d74831c"

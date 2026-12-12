@@ -1,0 +1,50 @@
+__type: "tm_component_icon_mappings"
+__uuid: "79618a83-0afc-47fe-4265-e1e2a0416a9b"
+mappings: [
+	{
+		__uuid: "79ef0452-d5c8-d024-05e1-5dccd183593a"
+		name: "tm_re_particle_emitter_component"
+		entity: "24fa0d3e-eabc-1b00-9028-517637792bcb"
+	}
+	{
+		__uuid: "e2505908-55e0-c36e-5e99-e450796b25c1"
+		name: "tm_re_channel_audio_component"
+		entity: "3e94ebce-3b91-da19-99a9-509f0d378916"
+	}
+	{
+		__uuid: "8c4cec26-5613-c031-cd21-7857e31d0a4a"
+		name: "tm_re_ambient_audio_component"
+		entity: "8accb719-208b-6002-034b-0588f6218624"
+	}
+	{
+		__uuid: "8a44f8b2-ee13-1cab-1059-d1267f74309d"
+		name: "tm_re_spatial_audio_component"
+		entity: "9128deda-4e9f-38c8-f11f-553075042fe9"
+	}
+	{
+		__uuid: "22207baf-48aa-2ba5-29f9-27e81896aa92"
+		name: "tm_re_directional_light_component"
+		entity: "62c5c09f-925f-856e-e0fc-a638e49c0630"
+	}
+	{
+		__uuid: "0c830621-ef0b-5fb2-bcbd-0c7f15a1e7c3"
+		name: "tm_re_point_light_component"
+		entity: "b7b4852b-afcf-4b62-b92f-6f4d4b3c9faf"
+	}
+	{
+		__uuid: "e191b533-2433-3e79-ee52-7e20a46ad80c"
+		name: "tm_re_spot_light_component"
+		entity: "03238060-9ab3-f13d-f602-37bb5e0f862a"
+	}
+	{
+		__uuid: "3c3d77a4-2d63-4430-be4a-3bdeb6c6d75a"
+		name: "tm_re_diffuse_light_probe_marker_component"
+		entity: "3dc4b7e1-555b-0746-c05e-4fbc1c5becc1"
+	}
+	{
+		__uuid: "c05f4ce6-fc9f-4b5b-b619-715603582110"
+		name: "tm_compute_simulation_component"
+		entity: "24fa0d3e-eabc-1b00-9028-517637792bcb"
+	}
+]
+__asset_uuid: "84398923-9c23-b287-af19-f60b3025c8bb"

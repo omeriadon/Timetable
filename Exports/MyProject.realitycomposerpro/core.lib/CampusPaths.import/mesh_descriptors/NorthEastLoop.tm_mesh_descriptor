@@ -1,0 +1,30 @@
+__type: "tm_mesh_descriptor"
+__uuid: "bbe12627-7f15-6ff6-016b-1cf40a91fae7"
+vertex_count: 100
+face_vertex_counts: {
+	__uuid: "3d621cfd-91be-0585-57b6-e5ced3f73655"
+	data: "955b713d-4efa-d1a7-2655-55b54b006952"
+	format: 83886112
+	value_count: 52
+}
+indices: {
+	__uuid: "166cfa9b-322d-8284-0a69-ceaef16e56b5"
+	data: "aea8c164-70a4-ce23-e4a5-9398de6ebd7c"
+	format: 83886112
+	value_count: 300
+}
+attributes: [
+	{
+		__uuid: "dcb327af-b976-0e93-4d09-5bea05312901"
+		name: "points"
+		interpolation: 2
+		semantic: 1
+		values: {
+			__uuid: "4a30077c-047a-3e12-7149-786417abb04a"
+			data: "ffc4129d-7ae3-23ef-051f-c7642dc26f2b"
+			format: 16910368
+			value_count: 100
+		}
+	}
+]
+__asset_uuid: "f49d64d8-89d2-687b-c9da-503d859db229"

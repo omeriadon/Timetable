@@ -242,8 +242,7 @@ final class StatusBadgeManager {
 			} catch {
 				return
 			}
-			guard !Task.isCancelled else { return }
-			guard let self, removalGenerations[id] == generation else { return }
+			guard !Task.isCancelled, let self, removalGenerations[id] == generation else { return }
 			removeBadge(id: id, generation: generation)
 		}
 	}

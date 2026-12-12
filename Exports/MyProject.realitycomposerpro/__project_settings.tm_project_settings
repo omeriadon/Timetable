@@ -1,0 +1,59 @@
+__type: "tm_settings_owner"
+__uuid: "a6ba733d-822f-06f8-f349-1ac14bf0525a"
+settings: [
+	{
+		__uuid: "c1ecb080-5072-de81-8330-63d9a1c5c5e7"
+		object: {
+			__type: "tm_global_rendering_settings"
+			__uuid: "00c37867-8f98-628d-73c6-262ed768d461"
+		}
+	}
+	{
+		__uuid: "35c37884-f4b9-7bff-0d5b-7cf1eb626a18"
+		object: {
+			__type: "tm_build_settings"
+			__uuid: "c5d2568f-ce8d-ff55-b706-fb205bdfaab8"
+			xcode_directory: ""
+			plugin_directory: ""
+			build_configuration: "Debug"
+		}
+	}
+	{
+		__uuid: "9dcbfc73-4cef-a953-960e-c336b13588c6"
+		object: {
+			__type: "tm_cloth_project_settings"
+			__uuid: "f5482343-7209-aee7-5dd7-7afe78206edd"
+			simulation: {
+				__uuid: "5e403eda-5caf-d52b-acf4-5ac27525a593"
+				is_global: true
+				gravity: {
+					__uuid: "bac93827-7728-d6e0-b750-dab575044adb"
+					y: -9.8100004196166992
+				}
+				wind: {
+					__uuid: "2cee5418-e699-7fae-c5d8-07ac60f38134"
+				}
+			}
+		}
+	}
+	{
+		__uuid: "5ac0490d-f7d1-a521-5c74-be261d323385"
+		object: {
+			__type: "tm_camera_component"
+			__uuid: "ee756f1a-9be9-9d31-498b-d934ef4003ef"
+			sensor_size: {
+				__uuid: "3da858ca-bb74-ec2d-2f5e-8dfdeb81466e"
+				x: 36
+				y: 24
+			}
+		}
+	}
+	{
+		__uuid: "d31dd401-0786-0199-f298-7801b5497048"
+		object: {
+			__type: "tm_lightmap_settings"
+			__uuid: "87d9bbc7-846c-55a5-902a-6291a84ee52b"
+		}
+	}
+]
+__asset_uuid: "ed00c5de-cb44-372e-c395-90d088463e92"

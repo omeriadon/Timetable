@@ -133,11 +133,7 @@ struct AdministrationAdministratorsView: View {
 			guard let updatedUser = try? await service.updateUserAuthority(
 				id: change.user.id,
 				authority: change.authority
-			) else {
-				return
-			}
-
-			guard let index = users.firstIndex(where: { $0.id == updatedUser.id }) else {
+			), let index = users.firstIndex(where: { $0.id == updatedUser.id }) else {
 				return
 			}
 
